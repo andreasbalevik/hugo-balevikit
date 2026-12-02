@@ -8,11 +8,9 @@ web
 
 ## Users
 
-**Arbeidshypotese basert på eksisterende innhold; bekreftes ved neste
-produktavklaring:** Primærbrukeren er en liten bedrift i Vestland som trenger
-en tydelig nettside og en enkel vei fra første vurdering til oppstart.
-Besøkeren vil forstå hva Balevik IT & Service tilbyr og be om et
-uforpliktende pristilbud.
+Primærbrukeren er en bedrift i Vestland, ofte liten til mellomstor, som ønsker
+en tydelig nettside og en enkel vei fra behov til løsning. Besøkeren vil
+forstå hva Balevik IT & Service tilbyr og be om et uforpliktende pristilbud.
 
 ## Product Purpose
 
@@ -36,7 +34,7 @@ fjernet fra nettsiden.
 - Nettsiden er inngangen til et lite tjenesteforetak og skal støtte vurdering
   av tilbudet og første kontakt.
 - Besøk skjer på mobil, nettbrett og PC.
-- Kontakt skjer primært via e-post og telefon.
+- Kontakt skjer bare via e-post og telefon. Kontaktskjema er ikke planlagt.
 - Innhold skrives i Markdown og rendres med Hugo-maler.
 - Produksjonsbygget bruker Tailwind CSS og publiseres som en statisk Netlify-
   deploy.
@@ -63,8 +61,6 @@ fjernet fra nettsiden.
   hjelpemidler.
 - Nye funksjoner og innhold må passe Hugo/Tailwind-oppsettet og den statiske
   publiseringen.
-- Åpen produktbeslutning: om kontaktflyten senere skal utvides utover e-post
-  og telefon.
 
 ## Brand Commitments
 
