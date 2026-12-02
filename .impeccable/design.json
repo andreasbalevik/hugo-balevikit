@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-09-02T07:09:07.168Z",
+  "generatedAt": "2026-12-02T14:45:08.000Z",
   "title": "Design System: Balevik IT & Service",
   "extensions": {
     "colorMeta": {
@@ -98,35 +98,35 @@
     "typographyMeta": {
       "display": {
         "displayName": "Display",
-        "purpose": "Hero- og sideoverskrifter."
+        "purpose": "Hovedoverskrift i hero."
       },
       "headline": {
         "displayName": "Headline",
-        "purpose": "Seksjonsoverskrifter."
+        "purpose": "Seksjonsoverskrifter i fjordblå."
       },
       "title": {
         "displayName": "Title",
-        "purpose": "Kort- og støtteoverskrifter."
+        "purpose": "FAQ-spørsmål og referansenavn."
       },
       "body": {
         "displayName": "Body",
-        "purpose": "Brødtekst og forklaringer."
+        "purpose": "Svar og forklaringer."
       },
       "label": {
         "displayName": "Label",
-        "purpose": "Handlingsetiketter og metadata."
+        "purpose": "Etiketter over kontaktdetaljer."
       }
     },
     "shadows": [
       {
-        "name": "ambient-low",
-        "value": "0 1px 2px 0 rgb(0 0 0 / 0.05)",
-        "purpose": "Rolig avgrensning av kontakt- og innholdsflater."
-      },
-      {
         "name": "action-lift",
         "value": "0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1)",
-        "purpose": "Moderat hover-løft på primære handlinger."
+        "purpose": "Hover på hero-handlingen."
+      },
+      {
+        "name": "floating-control",
+        "value": "0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1)",
+        "purpose": "Den faste Til-toppen-knappen."
       }
     ],
     "motion": [
@@ -156,33 +156,41 @@
       "name": "Primary Button",
       "kind": "button",
       "refersTo": "button-primary",
-      "description": "Hovedhandling på lyse flater.",
-      "html": "<a class=\"ds-button-primary\" href=\"#kontakt\">Ta kontakt</a>",
-      "css": ".ds-button-primary { display: inline-flex; align-items: center; justify-content: center; background: var(--color-primary, oklch(44% 0.11 244)); color: #fff; padding: 16px 32px; border-radius: 8px; font: 600 16px/1.5 'Inter', system-ui, sans-serif; text-decoration: none; transition: background-color 300ms, box-shadow 300ms, transform 300ms; } .ds-button-primary:hover { background: oklch(40% 0.10 244); transform: translateY(-2px); box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1); } .ds-button-primary:focus-visible { outline: 2px solid var(--color-primary, oklch(44% 0.11 244)); outline-offset: 2px; }"
+      "description": "Hovedhandling på lyse flater (brukes i innholdssidemalene).",
+      "html": "<a class=\"ds-button-primary\" href=\"#kontakt\">Send e-post</a>",
+      "css": ".ds-button-primary { display: inline-flex; align-items: center; justify-content: center; background: var(--color-primary, oklch(44% 0.11 244)); color: #fff; padding: 16px 32px; border-radius: 8px; font: 600 16px/1.5 'Inter', system-ui, sans-serif; text-decoration: none; transition: background-color 300ms; } .ds-button-primary:hover { background: color-mix(in oklab, var(--color-primary, oklch(44% 0.11 244)) 90%, transparent); } .ds-button-primary:focus-visible { outline: 2px solid var(--color-primary, oklch(44% 0.11 244)); outline-offset: 2px; }"
     },
     {
       "name": "Hero Button",
       "kind": "button",
       "refersTo": "button-hero",
-      "description": "Hovedhandling på mørk hero.",
-      "html": "<a class=\"ds-button-hero\" href=\"#kontakt\">Ta kontakt</a>",
-      "css": ".ds-button-hero { display: inline-flex; align-items: center; justify-content: center; background: #fff; color: var(--color-primary, oklch(44% 0.11 244)); padding: 16px 32px; border-radius: 8px; font: 600 16px/1.5 'Inter', system-ui, sans-serif; text-decoration: none; transition: background-color 300ms, box-shadow 300ms, transform 300ms; } .ds-button-hero:hover { background: #f3f4f6; transform: translateY(-2px); box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1); } .ds-button-hero:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }"
+      "description": "Hovedhandling på mørk hero; forsidens eneste primære handling.",
+      "html": "<a class=\"ds-button-hero\" href=\"#kontakt\">Få et uforpliktende pristilbud</a>",
+      "css": ".ds-button-hero { display: inline-flex; align-items: center; justify-content: center; background: #fff; color: var(--color-primary, oklch(44% 0.11 244)); padding: 16px 32px; border-radius: 8px; font: 600 16px/1.5 'Inter', system-ui, sans-serif; text-decoration: none; transition: transform 300ms, box-shadow 300ms; } .ds-button-hero:hover { transform: translateY(-2px); box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1); } .ds-button-hero:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }"
     },
     {
       "name": "Secondary Button",
       "kind": "button",
       "refersTo": "button-secondary",
-      "description": "Sekundær handling uten å konkurrere med hovedhandlingen.",
-      "html": "<a class=\"ds-button-secondary\" href=\"#tjenester\">Les mer</a>",
-      "css": ".ds-button-secondary { display: inline-flex; align-items: center; justify-content: center; background: transparent; color: var(--color-primary, oklch(44% 0.11 244)); padding: 16px 32px; border: 1px solid var(--color-primary, oklch(44% 0.11 244)); border-radius: 8px; font: 600 16px/1.5 'Inter', system-ui, sans-serif; text-decoration: none; transition: background-color 300ms, color 300ms; } .ds-button-secondary:hover { background: color-mix(in oklab, var(--color-primary, oklch(44% 0.11 244)) 5%, transparent); } .ds-button-secondary:focus-visible { outline: 2px solid var(--color-primary, oklch(44% 0.11 244)); outline-offset: 2px; }"
+      "description": "Sekundær handling ved siden av primærknappen (brukes i innholdssidemalene).",
+      "html": "<a class=\"ds-button-secondary\" href=\"#kontakt\">Ring oss</a>",
+      "css": ".ds-button-secondary { display: inline-flex; align-items: center; justify-content: center; background: transparent; color: var(--color-primary, oklch(44% 0.11 244)); padding: 16px 32px; border: 1px solid color-mix(in oklab, var(--color-primary, oklch(44% 0.11 244)) 30%, transparent); border-radius: 8px; font: 600 16px/1.5 'Inter', system-ui, sans-serif; text-decoration: none; transition: background-color 300ms; } .ds-button-secondary:hover { background: color-mix(in oklab, var(--color-primary, oklch(44% 0.11 244)) 5%, transparent); } .ds-button-secondary:focus-visible { outline: 2px solid var(--color-primary, oklch(44% 0.11 244)); outline-offset: 2px; }"
     },
     {
-      "name": "Service Card",
-      "kind": "card",
-      "refersTo": "card",
-      "description": "Tjenesteinformasjon med svak primærtint og tydelig tekst.",
-      "html": "<article class=\"ds-service-card\"><h3>Nettside</h3><p>En tydelig nettside tilpasset bedriften.</p></article>",
-      "css": ".ds-service-card { background: color-mix(in oklab, var(--color-primary, oklch(44% 0.11 244)) 2%, #fff); color: #1f2937; padding: 32px; border: 1px solid color-mix(in oklab, var(--color-primary, oklch(44% 0.11 244)) 20%, transparent); border-radius: 8px; } .ds-service-card h3 { margin: 0 0 24px; color: var(--color-primary, oklch(44% 0.11 244)); font: 500 20px/1.2 'Inter', system-ui, sans-serif; letter-spacing: -0.015em; } .ds-service-card p { margin: 0; font: 400 16px/1.625 'Inter', system-ui, sans-serif; } @media (min-width: 768px) { .ds-service-card { padding: 48px; } } @media (min-width: 1024px) { .ds-service-card { padding: 64px; } }"
+      "name": "FAQ Item",
+      "kind": "custom",
+      "refersTo": "faq-item",
+      "description": "Spørsmål og svar som rad uten kortramme, med skillelinjer og et + som roterer når raden åpnes.",
+      "html": "<details class=\"ds-faq-item\"><summary><span>Hva koster en nettside?</span><span class=\"ds-faq-plus\" aria-hidden=\"true\">+</span></summary><p>Det avhenger av omfang og behov. Du forteller om bedriften din, så får du et uforpliktende pristilbud.</p></details>",
+      "css": ".ds-faq-item { padding: 24px 0; border-top: 1px solid color-mix(in oklab, var(--color-primary, oklch(44% 0.11 244)) 15%, transparent); border-bottom: 1px solid color-mix(in oklab, var(--color-primary, oklch(44% 0.11 244)) 15%, transparent); color: #1f2937; } .ds-faq-item summary { display: flex; align-items: flex-start; justify-content: space-between; gap: 24px; list-style: none; cursor: pointer; border-radius: 4px; font: 500 18px/1.625 'Inter', system-ui, sans-serif; } .ds-faq-item summary::-webkit-details-marker { display: none; } .ds-faq-item summary:focus-visible { outline: 2px solid var(--color-primary, oklch(44% 0.11 244)); outline-offset: 2px; } .ds-faq-plus { color: var(--color-primary, oklch(44% 0.11 244)); font-size: 24px; line-height: 1; transition: transform 200ms; } .ds-faq-item[open] .ds-faq-plus { transform: rotate(45deg); } .ds-faq-item p { max-width: 65ch; margin: 16px 0 0; color: #374151; font: 400 16px/1.625 'Inter', system-ui, sans-serif; }"
+    },
+    {
+      "name": "Reference Link",
+      "kind": "custom",
+      "refersTo": "reference-link",
+      "description": "Referansenavn som lenke med vedvarende understrek, slik at farge ikke er eneste signal.",
+      "html": "<a class=\"ds-reference-link\" href=\"#referanser\">Fjord Apartments</a>",
+      "css": ".ds-reference-link { display: inline-block; padding: 4px 0; color: var(--color-primary, oklch(44% 0.11 244)); font: 500 18px/1.625 'Inter', system-ui, sans-serif; text-decoration: underline; text-decoration-color: color-mix(in oklab, var(--color-primary, oklch(44% 0.11 244)) 40%, transparent); text-underline-offset: 4px; } .ds-reference-link:hover { text-decoration-color: var(--color-primary, oklch(44% 0.11 244)); } .ds-reference-link:focus-visible { outline: 2px solid var(--color-primary, oklch(44% 0.11 244)); outline-offset: 2px; }"
     },
     {
       "name": "Navigation",
@@ -196,18 +204,18 @@
       "name": "Contact Card",
       "kind": "card",
       "refersTo": "card",
-      "description": "Kontaktflate for e-post, telefon og neste steg.",
-      "html": "<div class=\"ds-contact-card\"><strong>Ta kontakt</strong><a href=\"mailto:andreasbalevik@gmail.com\">andreasbalevik@gmail.com</a></div>",
-      "css": ".ds-contact-card { display: grid; gap: 32px; max-width: 42rem; margin: 0 auto; padding: 32px; background: #fff; border: 1px solid color-mix(in oklab, var(--color-primary, oklch(44% 0.11 244)) 20%, transparent); border-radius: 8px; box-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.05); color: #1f2937; } .ds-contact-card strong { color: var(--color-primary, oklch(44% 0.11 244)); font: 600 20px/1.2 'Inter', system-ui, sans-serif; } .ds-contact-card a { color: var(--color-primary, oklch(44% 0.11 244)); font: 600 20px/1.5 'Inter', system-ui, sans-serif; } .ds-contact-card a:focus-visible { outline: 2px solid var(--color-primary, oklch(44% 0.11 244)); outline-offset: 2px; } @media (min-width: 768px) { .ds-contact-card { padding: 48px; } }"
+      "description": "Flatt kort for e-post og telefon; 1px kant avgrenser det, uten skygge.",
+      "html": "<div class=\"ds-contact-card\"><div><p class=\"ds-label\">E-post</p><a href=\"mailto:andreasbalevik@gmail.com\">andreasbalevik@gmail.com</a></div><div class=\"ds-contact-row\"><p class=\"ds-label\">Telefon</p><a href=\"tel:+4795127723\">+47 95 12 77 23</a></div></div>",
+      "css": ".ds-contact-card { display: grid; gap: 32px; max-width: 42rem; margin: 0 auto; padding: 32px; background: #fff; border: 1px solid color-mix(in oklab, var(--color-primary, oklch(44% 0.11 244)) 20%, transparent); border-radius: 8px; color: #1f2937; text-align: center; } .ds-contact-card .ds-label { margin: 0 0 12px; color: #374151; font: 400 14px/1.5 'Inter', system-ui, sans-serif; letter-spacing: 0.1em; text-transform: uppercase; } .ds-contact-card .ds-contact-row { padding-top: 32px; border-top: 1px solid color-mix(in oklab, var(--color-primary, oklch(44% 0.11 244)) 20%, transparent); } .ds-contact-card a { display: inline-block; padding: 8px 0; color: var(--color-primary, oklch(44% 0.11 244)); font: 600 20px/1.4 'Inter', system-ui, sans-serif; text-decoration: none; border-radius: 4px; } .ds-contact-card a:hover { color: color-mix(in oklab, var(--color-primary, oklch(44% 0.11 244)) 80%, transparent); } .ds-contact-card a:focus-visible { outline: 2px solid var(--color-primary, oklch(44% 0.11 244)); outline-offset: 2px; } @media (min-width: 768px) { .ds-contact-card { padding: 48px; } }"
     }
   ],
   "narrative": {
     "northStar": "Det klare nordiske verkstedet",
-    "overview": "Dette er en arbeidsmetafor utledet fra den eksisterende nordiske, funksjonelle utformingen og er ikke en ny visuell retning. Systemet skal føles rolig, presist og lett å forstå. Hvit bakgrunn, en kjølig fjordblå aksent og moderate overflater lar tjenestene og neste steg være tydelige.\n\nKomposisjonen bruker god luft, enkel geometri og få visuelle virkemidler. Teknisk innhold kan få en tydeligere rolle gjennom den eksisterende svart-hvitt-heroen med blå overlay, men resten av siden skal ikke konkurrere med den.",
+    "overview": "Dette er en arbeidsmetafor utledet fra den eksisterende nordiske, funksjonelle utformingen og er ikke en ny visuell retning. Systemet skal føles rolig, presist og lett å forstå. Hvit bakgrunn, en kjølig fjordblå aksent og moderate overflater lar budskapet og neste steg være tydelige.\n\nKomposisjonen bruker god luft, enkel geometri og få visuelle virkemidler. Teknisk innhold kan få en tydeligere rolle gjennom den eksisterende svart-hvitt-heroen med blå overlay, men resten av siden skal ikke konkurrere med den.",
     "keyCharacteristics": [
       "kjølig fjordblå aksent mot hvite og mørke nøytraler",
       "Inter med moderate vekter og balanserte overskrifter",
-      "flate eller svakt løftede overflater med konsistente kanter",
+      "flate overflater med konsistente 1px kanter; skygge bare som respons på hover",
       "tydelig responsiv rytme fremfor dekorativ kompleksitet"
     ],
     "rules": [
@@ -232,7 +240,8 @@
       "Do bruk Tailwind utilities og eksisterende container-/spacing-mønstre.",
       "Do hold én tydelig primærhandling per seksjon.",
       "Do behold 1px grenser, moderate radier og synlig tastaturfokus.",
-      "Do la hero-bildet være teknisk, svart-hvitt og blåtonet av overlayen."
+      "Do la hero-bildet være teknisk, svart-hvitt og blåtonet av overlayen.",
+      "Do skille lenker fra vanlig tekst med mer enn farge, for eksempel en vedvarende understrek."
     ],
     "donts": [
       "Don't introduser nye fargepaletter, gradienter eller tunge skygger uten en konkret funksjon.",
