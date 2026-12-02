@@ -1,4 +1,4 @@
-{{/* Adds Service schema because local money pages need explicit service intent beyond generic WebPage schema. */}}
+{{/* Adds Service schema for the home page and any page that opts in, because local services need explicit service intent beyond generic WebPage schema. */}}
 {{- $enabled := false -}}
 {{- if .Params.service -}}
   {{- $enabled = true -}}
@@ -8,7 +8,7 @@
     {{- $enabled = true -}}
   {{- end -}}
 {{- end -}}
-{{- if and $enabled .IsPage -}}
+{{- if and $enabled (or .IsPage .IsHome) -}}
   {{- $description := .Description | default (.Summary | plainify) -}}
   {{- $serviceName := .Params.service_name | default .Title -}}
   {{- $serviceType := .Params.service_type | default $serviceName -}}

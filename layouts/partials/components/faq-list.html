@@ -1,0 +1,12 @@
+{{/* Expects a list of question/answer items; shared by the home page and content pages. */}}
+<div class="border-y border-primary/15 divide-y divide-primary/15">
+  {{ range . }}
+  <details class="group py-6">
+    <summary class="flex items-start justify-between gap-6 list-none cursor-pointer rounded text-left text-lg font-medium leading-relaxed focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary [&::-webkit-details-marker]:hidden">
+      <span>{{ .question }}</span>
+      <span class="text-primary text-2xl leading-none transition-transform duration-200 group-open:rotate-45" aria-hidden="true">+</span>
+    </summary>
+    <p class="mt-4 max-w-prose text-base leading-relaxed text-gray-700">{{ .answer }}</p>
+  </details>
+  {{ end }}
+</div>

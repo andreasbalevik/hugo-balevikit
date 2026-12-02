@@ -1,0 +1,38 @@
+{{/* Each row is one promise, compared against a typical publishing platform, so the claims are not repeated elsewhere. */}}
+{{- $rows := slice
+  (dict
+    "title" "Åpen teknologi, ikke abonnement"
+    "typical" "Plattformer og utvidelser med lisenser og abonnement du må følge opp."
+    "ours" "Åpen teknologi uten plattformlisens. Vi velger løsningen som dekker behovet og holder kostnadene nede.")
+  (dict
+    "title" "Færre ting som kan gå galt"
+    "typical" "Database, administrasjonspanel og utvidelser fra mange leverandører."
+    "ours" "Ferdige filer uten database eller utvidelser. Ingen løsning er helt uten risiko, men det er mindre som kan angripes.")
+  (dict
+    "title" "Lite å vedlikeholde"
+    "typical" "Jevnlige oppdateringer av plattform, tema og utvidelser."
+    "ours" "Færre deler som må oppdateres. Siden kan stå uendret til du har noe nytt å fortelle.")
+-}}
+<section id="hvorfor" aria-labelledby="hvorfor-heading" class="bg-primary/2">
+    <div class="container">
+        <div class="text-center mb-16">
+            <h2 id="hvorfor-heading" class="text-2xl md:text-3xl lg:text-4xl font-medium leading-[1.2] tracking-[-0.015em] text-balance mt-0 mb-6 text-primary">Statiske nettsider med åpen teknologi</h2>
+            <p class="text-lg leading-relaxed text-pretty max-w-2xl mx-auto">Vi bygger enkle nettsider som består av ferdige filer. Slik skiller de seg fra en typisk publiseringsplattform som WordPress.</p>
+        </div>
+        <div class="max-w-5xl mx-auto divide-y divide-primary/20 border-y border-primary/20">
+            {{ range $rows }}
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 lg:gap-12 py-8 lg:py-10">
+                <h3 class="text-xl md:text-2xl font-medium leading-[1.2] tracking-[-0.015em] text-balance mt-0 mb-0 text-primary">{{ .title }}</h3>
+                <div>
+                    <p class="text-sm font-semibold uppercase tracking-widest text-gray-700 mt-0 mb-2">Typisk plattform</p>
+                    <p class="text-base leading-relaxed text-gray-700 text-pretty mb-0">{{ .typical }}</p>
+                </div>
+                <div>
+                    <p class="text-sm font-semibold uppercase tracking-widest text-primary mt-0 mb-2">Vår løsning</p>
+                    <p class="text-base leading-relaxed text-pretty mb-0">{{ .ours }}</p>
+                </div>
+            </div>
+            {{ end }}
+        </div>
+    </div>
+</section>

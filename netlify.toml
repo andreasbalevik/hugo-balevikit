@@ -12,3 +12,27 @@
   to = "/#kontakt"
   status = 301
   force = true
+
+[[redirects]]
+  from = "/nettsider-for-bedrifter-i-vestland/"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/nettside-for-bedrifter-i-sogndal/"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/prototyping-mvp-proof-of-concept/"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/it-kompetanse-og-programmering/"
+  to = "/"
+  status = 301
+  force = true
