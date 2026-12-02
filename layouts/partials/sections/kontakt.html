@@ -9,20 +9,20 @@
             <div class="space-y-8">
                 <div>
                     <p class="text-sm text-gray-700 uppercase tracking-widest mb-3">E-post</p>
-                    <a href="mailto:{{ .Site.Params.email }}" class="text-xl font-semibold text-primary hover:text-primary/80 transition-colors break-all rounded focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+                    <a href="mailto:{{ .Site.Params.email }}" class="inline-block py-2 text-xl font-semibold text-primary hover:text-primary/80 transition-colors break-all rounded focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
                         {{ .Site.Params.email }}
                     </a>
                 </div>
 
                 <div class="border-t border-primary/20 pt-8">
                     <p class="text-sm text-gray-700 uppercase tracking-widest mb-3">Telefon</p>
-                    <a href="tel:{{ .Site.Params.phone | replaceRE `\s` `` }}" class="text-xl font-semibold text-primary hover:text-primary/80 transition-colors rounded focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+                    <a href="tel:{{ .Site.Params.phone | replaceRE `\s` `` }}" class="inline-block py-2 text-xl font-semibold text-primary hover:text-primary/80 transition-colors rounded focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
                         {{ .Site.Params.phone }}
                     </a>
                 </div>
 
                 <div class="border-t border-primary/20 pt-8">
-                    <p class="text-sm text-gray-700">Eller ring – vi svarer på hverdager. Org.nr: {{ .Site.Params.orgnr }}</p>
+                    <p class="text-sm text-gray-700">Vi svarer på hverdager.</p>
                 </div>
             </div>
         </div>
