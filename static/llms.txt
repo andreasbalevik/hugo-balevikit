@@ -24,7 +24,7 @@
 
 ## Key pages
 
-- / — company overview, client references, what we work for, questions and answers, and contact information
+- / — company overview, what we work for, questions and answers, contact information, and client references
 
 ## Structured data
 

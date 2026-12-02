@@ -43,10 +43,10 @@ fjernet fra nettsiden.
 
 ## Capabilities and Constraints
 
-- Nettstedet er én kort forside med hero, kunder, hva vi jobber for, spørsmål
-  og svar og kontakt. Det skal holdes enkelt: ingen prosessbeskrivelse og ingen
-  fordelsliste. Det finnes ingen egne støttesider; gamle adresser videresendes
-  med 301 i `netlify.toml`.
+- Nettstedet er én kort forside med hero, hva vi jobber for, spørsmål og svar,
+  kontakt og referanser nederst. Det skal holdes enkelt: ingen
+  prosessbeskrivelse og ingen fordelsliste. Det finnes ingen egne
+  støttesider; gamle adresser videresendes med 301 i `netlify.toml`.
 - Hovedleveransen er statiske nettsider med ferdig genererte filer og få
   serverkomponenter.
 - Innhold oppdateres ut fra kundens behov: enten et enkelt publiseringsverktøy
@@ -79,7 +79,7 @@ fjernet fra nettsiden.
 ## Evidence on Hand
 
 - Kundeoversikt og eventuelle eksterne kundelenker finnes i
-  `layouts/partials/sections/kunder.html`.
+  `layouts/partials/sections/referanser.html`.
 - Geografisk område og spørsmål og svar finnes i `content/_index.md`.
 - E-post, telefon, organisasjonsnummer og tjenesteområde finnes i
   `hugo.toml`.

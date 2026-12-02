@@ -50,12 +50,12 @@ theme = 'balevikit-tailwindcss-hugo-theme'
 
 [menu]
   [[menu.main]]
-    name = "Kunder"
-    url = "/#kunder"
-    weight = 1
-  [[menu.main]]
     name = "Kontakt"
     url = "/#kontakt"
+    weight = 1
+  [[menu.main]]
+    name = "Referanser"
+    url = "/#referanser"
     weight = 2
 
 [sitemap]
