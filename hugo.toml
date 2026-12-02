@@ -50,17 +50,13 @@ theme = 'balevikit-tailwindcss-hugo-theme'
 
 [menu]
   [[menu.main]]
-    name = "Slik fungerer det"
-    url = "/#slik-fungerer-det"
-    weight = 1
-  [[menu.main]]
     name = "Kunder"
     url = "/#kunder"
-    weight = 2
+    weight = 1
   [[menu.main]]
     name = "Kontakt"
     url = "/#kontakt"
-    weight = 3
+    weight = 2
 
 [sitemap]
   changefreq = 'monthly'

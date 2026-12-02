@@ -43,9 +43,10 @@ fjernet fra nettsiden.
 
 ## Capabilities and Constraints
 
-- Nettstedet er én forside med hero, slik det fungerer, hvorfor statisk og
-  åpen teknologi, kunder, spørsmål og svar og kontakt. Det finnes ingen egne
-  støttesider; gamle adresser videresendes med 301 i `netlify.toml`.
+- Nettstedet er én kort forside med hero, kunder, spørsmål og svar og kontakt.
+  Det skal holdes enkelt: ingen prosessbeskrivelse og ingen fordelsliste. Det
+  finnes ingen egne støttesider; gamle adresser videresendes med 301 i
+  `netlify.toml`.
 - Hovedleveransen er statiske nettsider med ferdig genererte filer og få
   serverkomponenter.
 - Innhold oppdateres ut fra kundens behov: enten et enkelt publiseringsverktøy
