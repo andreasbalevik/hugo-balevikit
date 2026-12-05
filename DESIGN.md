@@ -149,8 +149,14 @@ fire fargenøklene som lag:
 - `accent = '#00578a'` — lag 4, fjordblå primærfarge, samme farge som
   `oklch(44% 0.11 244)`
 
-De fire fargene ligger i samme fargetone (202–203°), som er det som binder
-paletten sammen. Målte kontraster på den rendrede flaten:
+Temaet ber om en monokromatisk eller dempet analog palett rundt kundens
+primærfarge. De tre kromatiske rollene ligger derfor på samme fargetone som
+`accent`: målt til 202,2° (`accent`), 202,5° (`surface`) og 203,5°
+(`secondary`). Spredningen er 1,3°, altså mindre enn ett kanalsteg i 8-bits
+RGB — å snappe `surface` og `secondary` nøyaktig til `accent`-tonen gir samme
+hex-verdi. `dominant` er akromatisk hvit fordi det er nettstedets faktiske
+side- og headerflate. Ingen komplementær- eller triadefarge brukes på store
+flater. Målte kontraster på den rendrede flaten:
 
 | Par | Forhold |
 | --- | --- |
