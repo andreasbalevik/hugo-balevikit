@@ -136,12 +136,30 @@ visuelle farger må ha en funksjonell grunn og skal ikke bli en ny merkevarefarg
 
 ### Designroller
 
-Palettrollene (60–30–10) er deklarert i `hugo.toml` under `[params.design]`:
+Palettrollene (60–30–10) er deklarert i `hugo.toml` under `[params.design]`.
+Grunnrollene:
 
 - `dominant = '#ffffff'` — hvit side- og headerflate
 - `secondary = '#111827'` — mørk skiferflate i footer
 - `accent = '#00578a'` — fjordblå primærfarge, samme farge som
   `oklch(44% 0.11 244)`
+
+Innholdsrollene dekker resten av fargebehovene og er hentet fra paletten over
+og fra dagens rendering:
+
+- `surface-tint = '#fafcfd'` — fjordtinten på annenhver seksjon (fjordblå 2 %
+  over hvit)
+- `text-muted = '#374151'` — dempet skifer, samme farge som `text-gray-700`
+- `border-subtle = '#e5e7eb'` — lys skiferkant, diskré skillelinje
+- `border-strong = '#374151'` — kontrollgrense, holdt nøytral så den ikke
+  forveksles med fjordblå fokusmarkering
+- `accent-strong = '#004a75'` — fjordblå 15 % mørkere, til hover og uthevet
+  handling
+- `focus = '#00578a'` — fjordblå fokusmarkering, som `outline-primary`
+
+`success`, `error` og `warning` er ikke deklarert: nettstedet har ingen
+statusflater i dag, og temaets delte standardverdier gjelder til en slik flate
+finnes.
 
 Temaet maler `html` med dominant og setter målt forgrunnsfarge på `body` og
 `h1`–`h6` (`#000000` på hvit flate). Brødtekst og overskrifter uten eksplisitt

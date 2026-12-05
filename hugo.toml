@@ -47,6 +47,16 @@ theme = 'balevikit-tailwindcss-hugo-theme'
   secondary = '#111827'
   accent = '#00578a'
 
+  # Innholdsrollene. Å oppgi én av dem aktiverer hele settet; verdiene under er
+  # nettstedets egne farger, ikke temaets nøytrale standarder.
+  surface-tint = '#fafcfd'   # fjordblå 2 % over hvit = dagens seksjonsflate
+  text-muted = '#374151'     # dempet skifer, samme farge som text-gray-700
+  border-subtle = '#e5e7eb'  # lys skiferkant, diskré skillelinje
+  border-strong = '#374151'  # kontrollgrense (3:1-krav), holdt nøytral så den
+                             # ikke forveksles med fjordblå fokusmarkering
+  accent-strong = '#004a75'  # fjordblå 15 % mørkere (temaets dokumenterte regel)
+  focus = '#00578a'          # fjordblå fokusmarkering, som outline-primary
+
 [params.schema]
   localBusiness = true
 

@@ -1,3 +1,9 @@
+/* Nettstedsspesifikk CSS. Fjordblå er nettstedets egen primærfarge og må stå her:
+   temaets README peker på denne overstyringen, og Tailwind beregner
+   alfavarianter (bg-primary/10 osv.) fra verdien ved byggetid. Samme verdi er
+   deklarert som [params.design].accent i hugo.toml, som gir temaets
+   --color-primary, --color-on-accent og kontrastsjekk på bygget. */
+
 @theme {
   --color-primary: oklch(44% 0.11 244);
 }
