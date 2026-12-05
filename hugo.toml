@@ -1,4 +1,5 @@
 baseURL = 'https://balevikit.no/'
+defaultContentLanguage = 'nb'
 languageCode = 'nb-NO'
 title = 'Balevik IT & Service'
 theme = 'balevikit-tailwindcss-hugo-theme'
@@ -37,6 +38,10 @@ theme = 'balevikit-tailwindcss-hugo-theme'
   logo = 'logo.png'
   twitter_card = 'summary_large_image'
   theme_color = '#00578a'
+
+# Beholder nettsidens mørke skiferflate i delt footer (DESIGN.md: neutral-dark).
+[params.design]
+  secondary = '#111827'
 
 [params.schema]
   localBusiness = true

@@ -78,7 +78,7 @@ components:
     padding: "0.25rem 0"
   navigation:
     backgroundColor: "{colors.neutral-bg}"
-    height: "70px"
+    height: "69px"
 ---
 
 # Design System: Balevik IT & Service
@@ -124,7 +124,7 @@ handlinger, lenker, fokus og strukturelle detaljer.
 - **Kulltekst** (`#1f2937`): Brødtekst.
 - **Dempet skifer** (`#374151`): Sekundær tekst og metadata.
 - **Lys skiferkant** (`#e5e7eb`): Diskré grenser og skillelinjer. Navigasjonens
-  bunnkant bruker den nærliggende `#e2e8f0`.
+  bunnkant bruker 20 % mørk skifer over hvit flate.
 
 ### Named Rules
 
@@ -167,8 +167,8 @@ vertikal padding fra 768px.
 Innholdet er én sentrert kolonne på alle bredder, uten kolonnegrid. Tekst og
 FAQ ligger i en smal kolonne (768px), kontaktkortet og referanselisten i en
 smalere (672px). Mellom seksjonsoverskrift og
-innhold er det 48–64px. Navigasjonen er fast med 70px høyde; siden bruker 80px
-scroll-offset for å unngå at ankere skjules.
+innhold er det 48–64px. Navigasjonen er klebrig (sticky) med 69px høyde; siden
+bruker 80px scroll-offset for å unngå at ankere skjules.
 
 Siden er mobil-først. Hero-innhold, navigasjon, kontaktflater og lister skal
 fortsatt ha tydelig rekkefølge og ingen horisontal overflow på små skjermer.
@@ -243,10 +243,10 @@ linjelengde.
 
 ### Navigation
 
-Navigasjonen er en fast, hvit 70px-flate med diskret bunnkant. Desktop-lenker
-bruker 16px tekst og 32px gap. Under 1024px erstattes lenkene av en hamburgermeny
-som åpner under navigasjonen og beholder store nok trykkflater, tydelig fokus og
-samme teksthierarki.
+Navigasjonen er en klebrig, hvit 69px-flate med diskret bunnkant. Lenkene bruker
+18px tekst og 8px gap. Når lenkene ikke lenger får plass ved siden av logoen,
+erstattes de av en «Meny»-knapp som åpner et panel under navigasjonen og beholder
+store nok trykkflater, tydelig fokus og samme teksthierarki.
 
 ### Hero
 
@@ -257,8 +257,8 @@ begrenset innholdsområde med lik luft over og under.
 
 ### Footer
 
-Footeren er en mørk skiferflate (`#111827`) med hvit tittel og sentrert
-kontaktinformasjon i lys grå, som blir hvit ved hover.
+Footeren er en mørk skiferflate (`#111827`) med hvit tittel og venstrejustert
+kontaktinformasjon i hvitt med understrekede lenker.
 
 ### Til toppen
 
