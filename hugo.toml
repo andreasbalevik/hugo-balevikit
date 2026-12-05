@@ -39,9 +39,13 @@ theme = 'balevikit-tailwindcss-hugo-theme'
   twitter_card = 'summary_large_image'
   theme_color = '#00578a'
 
-# Beholder nettsidens mørke skiferflate i delt footer (DESIGN.md: neutral-dark).
+# Felles palettroller (temaets 60–30–10), hentet fra nettstedets egen palett i
+# DESIGN.md: dominant = hvit side- og headerflate, secondary = mørk skiferflate
+# i footer, accent = fjordblå primærfarge (oklch(44% 0.11 244) = #00578a).
 [params.design]
+  dominant = '#ffffff'
   secondary = '#111827'
+  accent = '#00578a'
 
 [params.schema]
   localBusiness = true

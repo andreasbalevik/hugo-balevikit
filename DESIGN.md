@@ -121,15 +121,34 @@ handlinger, lenker, fokus og strukturelle detaljer.
 
 - **Hvit bakgrunn** (`#ffffff`): Seksjonsbakgrunn, kort og tekst på mørke flater.
 - **Mørk skifer** (`#111827`): Navigasjonstekst og footerflate.
-- **Kulltekst** (`#1f2937`): Brødtekst.
+- **Kulltekst** (`#1f2937`): Brødtekst og metadata med eksplisitt tekstfarge
+  (`text-gray-700`/`text-gray-800`). Tekst uten eksplisitt tekstfarge får
+  temaets målte forgrunnsfarge på dominant-flaten, se Designroller.
 - **Dempet skifer** (`#374151`): Sekundær tekst og metadata.
 - **Lys skiferkant** (`#e5e7eb`): Diskré grenser og skillelinjer. Navigasjonens
-  bunnkant bruker 20 % mørk skifer over hvit flate.
+  bunnkant bruker 20 % av temaets forgrunnsfarge på dominant-flaten over hvit
+  flate.
 
 ### Named Rules
 
 **The Fjord Accent Rule.** Bruk fjordblå som eneste strukturelle aksent. Nye
 visuelle farger må ha en funksjonell grunn og skal ikke bli en ny merkevarefarge.
+
+### Designroller
+
+Palettrollene (60–30–10) er deklarert i `hugo.toml` under `[params.design]`:
+
+- `dominant = '#ffffff'` — hvit side- og headerflate
+- `secondary = '#111827'` — mørk skiferflate i footer
+- `accent = '#00578a'` — fjordblå primærfarge, samme farge som
+  `oklch(44% 0.11 244)`
+
+Temaet maler `html` med dominant og setter målt forgrunnsfarge på `body` og
+`h1`–`h6` (`#000000` på hvit flate). Brødtekst og overskrifter uten eksplisitt
+tekstfarge rendres derfor svart, mens flater med egen tekstfarge (hero, footer)
+og eksplisitte tekstfarge-utilities beholder dagens farger. Fjordtinten på
+annenhver seksjon legges nå over hvit flate og blir litt lysere
+(`#f4f7f9` → `#fafcfd`).
 
 ## Typography
 
