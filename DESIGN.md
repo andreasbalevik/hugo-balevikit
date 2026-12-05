@@ -137,29 +137,22 @@ visuelle farger må ha en funksjonell grunn og skal ikke bli en ny merkevarefarg
 ### Designroller
 
 Palettrollene (60–30–10) er deklarert i `hugo.toml` under `[params.design]`.
-Grunnrollene:
+Temaet har fem valgfrie og uavhengige nøkler — `dominant`, `secondary`,
+`accent`, `font_body` og `font_heading` — og nettstedet bruker de tre
+fargenøklene:
 
 - `dominant = '#ffffff'` — hvit side- og headerflate
 - `secondary = '#111827'` — mørk skiferflate i footer
 - `accent = '#00578a'` — fjordblå primærfarge, samme farge som
   `oklch(44% 0.11 244)`
 
-Innholdsrollene dekker resten av fargebehovene og er hentet fra paletten over
-og fra dagens rendering:
+`font_body` og `font_heading` er ikke satt: nettstedet har ingen egen
+fonttoken, og systemfonten gjelder uendret.
 
-- `surface-tint = '#fafcfd'` — fjordtinten på annenhver seksjon (fjordblå 2 %
-  over hvit)
-- `text-muted = '#374151'` — dempet skifer, samme farge som `text-gray-700`
-- `border-subtle = '#e5e7eb'` — lys skiferkant, diskré skillelinje
-- `border-strong = '#374151'` — kontrollgrense, holdt nøytral så den ikke
-  forveksles med fjordblå fokusmarkering
-- `accent-strong = '#004a75'` — fjordblå 15 % mørkere, til hover og uthevet
-  handling
-- `focus = '#00578a'` — fjordblå fokusmarkering, som `outline-primary`
-
-`success`, `error` og `warning` er ikke deklarert: nettstedet har ingen
-statusflater i dag, og temaets delte standardverdier gjelder til en slik flate
-finnes.
+De øvrige fargebehovene er ikke en del av profilen. De ligger som før i
+Tailwind-utilities i malene (`text-gray-700`, `border-primary/20`,
+`bg-primary/2`) og som nettstedets egen primærfarge i
+`assets/css/custom.css`.
 
 Temaet maler `html` med dominant og setter målt forgrunnsfarge på `body` og
 `h1`–`h6` (`#000000` på hvit flate). Brødtekst og overskrifter uten eksplisitt
@@ -204,8 +197,8 @@ vertikal padding fra 768px.
 Innholdet er én sentrert kolonne på alle bredder, uten kolonnegrid. Tekst og
 FAQ ligger i en smal kolonne (768px), kontaktkortet og referanselisten i en
 smalere (672px). Mellom seksjonsoverskrift og
-innhold er det 48–64px. Navigasjonen er klebrig (sticky) med 69px høyde; siden
-bruker 80px scroll-offset for å unngå at ankere skjules.
+innhold er det 48–64px. Navigasjonen er 69px høy og scroller bort med siden
+(ikke klebrig); `scroll-padding-top: 80px` ligger i temaet.
 
 Siden er mobil-først. Hero-innhold, navigasjon, kontaktflater og lister skal
 fortsatt ha tydelig rekkefølge og ingen horisontal overflow på små skjermer.
@@ -280,10 +273,12 @@ linjelengde.
 
 ### Navigation
 
-Navigasjonen er en klebrig, hvit 69px-flate med diskret bunnkant. Lenkene bruker
-18px tekst og 8px gap. Når lenkene ikke lenger får plass ved siden av logoen,
-erstattes de av en «Meny»-knapp som åpner et panel under navigasjonen og beholder
-store nok trykkflater, tydelig fokus og samme teksthierarki.
+Navigasjonen kommer fra temaet: en hvit 69px-flate med diskret bunnkant som
+scroller bort med siden. Lenkene bruker 16px tekst, 8px gap og 44px høyde. Under
+1024px erstattes de av en 44×44px ikonknapp med `aria-label` «Åpne hovedmeny»
+(«Lukk hovedmeny» når den er åpen) og `aria-expanded`; menyen foldes ut under
+navigasjonsraden. Menyen er brukbar uten JavaScript: uten skript står lenkene
+synlige og knappen er skjult.
 
 ### Hero
 
@@ -294,8 +289,12 @@ begrenset innholdsområde med lik luft over og under.
 
 ### Footer
 
-Footeren er en mørk skiferflate (`#111827`) med hvit tittel og venstrejustert
-kontaktinformasjon i hvitt med understrekede lenker.
+Footeren kommer fra temaet: en mørk skiferflate (`#111827`) med hvit tittel og
+venstrejustert kontaktinformasjon i hvitt med understrekede lenker.
+Kontaktlinjene (e-post, telefon, org.nr.) har ikoner i samme flatefarge som
+teksten, og krediteringen «Nettside levert av Balevik IT» står nederst ved siden
+av opphavsretten. Nettstedet har ingen `[params.footer]`, så temaets
+standardkolonne med kontaktinformasjon gjelder.
 
 ### Til toppen
 
