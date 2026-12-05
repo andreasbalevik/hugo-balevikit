@@ -113,14 +113,15 @@ handlinger, lenker, fokus og strukturelle detaljer.
 
 - **Fjordblå** (`oklch(44% 0.11 244)`): Primær handling, overskrifter, lenker,
   fokus og heroens underliggende flate.
-- **Fjordtint** (fjordblå ved 2 % opasitet): Bakgrunn på annenhver seksjon, så
-  seksjonene skilles uten linjer. Kanter på kort og FAQ bruker fjordblå ved
-  15–20 %.
+- **Fjordtint** (`#e4eef4`, lag 2): Bakgrunn på annenhver seksjon og på
+  innholdsboksene, så seksjonene skilles uten linjer. Kanter på kort og FAQ
+  bruker fjordblå ved 15–20 %, og innholdsboksene fortsatt `bg-primary/2`.
 
 ### Neutral
 
 - **Hvit bakgrunn** (`#ffffff`): Seksjonsbakgrunn, kort og tekst på mørke flater.
-- **Mørk skifer** (`#111827`): Navigasjonstekst og footerflate.
+- **Mørk fjordskifer** (`#1b2932`): Footerflate og tekst i navigasjonen på
+  mørke flater.
 - **Kulltekst** (`#1f2937`): Brødtekst og metadata med eksplisitt tekstfarge
   (`text-gray-700`/`text-gray-800`). Tekst uten eksplisitt tekstfarge får
   temaets målte forgrunnsfarge på dominant-flaten, se Designroller.
@@ -137,29 +138,42 @@ visuelle farger må ha en funksjonell grunn og skal ikke bli en ny merkevarefarg
 ### Designroller
 
 Palettrollene (60–30–10) er deklarert i `hugo.toml` under `[params.design]`.
-Temaet har fem valgfrie og uavhengige nøkler — `dominant`, `secondary`,
-`accent`, `font_body` og `font_heading` — og nettstedet bruker de tre
-fargenøklene:
+Temaet har seks valgfrie og uavhengige nøkler — `dominant`, `surface`,
+`secondary`, `accent`, `font_body` og `font_heading` — og nettstedet bruker de
+fire fargenøklene som lag:
 
-- `dominant = '#ffffff'` — hvit side- og headerflate
-- `secondary = '#111827'` — mørk skiferflate i footer
-- `accent = '#00578a'` — fjordblå primærfarge, samme farge som
+- `dominant = '#ffffff'` — lag 1, hvit side- og headerflate
+- `surface = '#e4eef4'` — lag 2, fjordtint `hsl(202 42% 93%)` på annenhver
+  seksjon og innholdsbokser, brukt som `bg-surface text-on-surface`
+- `secondary = '#1b2932'` — lag 3, mørk fjordskifer `hsl(203 30% 15%)` i footer
+- `accent = '#00578a'` — lag 4, fjordblå primærfarge, samme farge som
   `oklch(44% 0.11 244)`
+
+De fire fargene ligger i samme fargetone (202–203°), som er det som binder
+paletten sammen. Målte kontraster på den rendrede flaten:
+
+| Par | Forhold |
+| --- | --- |
+| Brødtekst på dominant (`#000000` på `#ffffff`) | 21,0:1 |
+| Brødtekst på surface (`#000000` på `#e4eef4`) | 17,8:1 |
+| Tekst på secondary (`#ffffff` på `#1b2932`) | 14,9:1 |
+| Accent mot hvit (`#00578a` på `#ffffff`) | 7,7:1 |
+| Accent mot surface (`#00578a` på `#e4eef4`) | 6,5:1 |
+| Surface mot dominant (`#e4eef4` mot `#ffffff`) | 1,2:1 (lagdeling, ikke tekstkontrast) |
 
 `font_body` og `font_heading` er ikke satt: nettstedet har ingen egen
 fonttoken, og systemfonten gjelder uendret.
 
-De øvrige fargebehovene er ikke en del av profilen. De ligger som før i
-Tailwind-utilities i malene (`text-gray-700`, `border-primary/20`,
-`bg-primary/2`) og som nettstedets egen primærfarge i
+Fargebehovene utenfor de fire rollene ligger som før i Tailwind-utilities i
+malene (`text-gray-700`, `border-primary/20`, `bg-primary/2` i
+innholdsboksene) og som nettstedets egen primærfarge i
 `assets/css/custom.css`.
 
 Temaet maler `html` med dominant og setter målt forgrunnsfarge på `body` og
-`h1`–`h6` (`#000000` på hvit flate). Brødtekst og overskrifter uten eksplisitt
-tekstfarge rendres derfor svart, mens flater med egen tekstfarge (hero, footer)
-og eksplisitte tekstfarge-utilities beholder dagens farger. Fjordtinten på
-annenhver seksjon legges nå over hvit flate og blir litt lysere
-(`#f4f7f9` → `#fafcfd`).
+`h1`–`h6` (`#000000` på hvit og på fjordtint flate). Brødtekst og overskrifter
+uten eksplisitt tekstfarge rendres derfor svart, mens flater med egen
+tekstfarge (hero, footer) og eksplisitte tekstfarge-utilities beholder dagens
+farger.
 
 ## Typography
 

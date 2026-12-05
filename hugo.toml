@@ -39,15 +39,20 @@ theme = 'balevikit-tailwindcss-hugo-theme'
   twitter_card = 'summary_large_image'
   theme_color = '#00578a'
 
-# Temaets designprofil. Alle nøklene er valgfrie og uavhengige, og verdiene er
-# hentet fra nettstedets egen palett i DESIGN.md: dominant = hvit side- og
-# headerflate, secondary = mørk skiferflate i footer, accent = fjordblå
-# primærfarge (oklch(44% 0.11 244) = #00578a, må ha minst 4,5:1 mot hvit).
+# Temaets designprofil. Alle nøklene er valgfrie og uavhengige, og de fire
+# fargene er nettstedets egen palett i lag (60–30–10, se DESIGN.md):
+#   dominant = hvit side- og headerflate, lag 1 (lysest)
+#   surface  = fjordtint hsl(202 42% 93%), lag 2 på annenhver seksjon og kort
+#   secondary = mørk fjordskifer hsl(203 30% 15%), lag 3 i footer
+#   accent   = fjordblå primærfarge oklch(44% 0.11 244) = #00578a, lag 4
+# Alle fire ligger i samme fargetonefamilie (202–203°), og accent har 7,69:1
+# mot hvit (temaet krever minst 4,5:1 for primærhandlinger).
 # font_body/font_heading er ikke satt: nettstedet har ingen egen fonttoken, og
 # systemfonten gjelder uendret.
 [params.design]
   dominant = '#ffffff'
-  secondary = '#111827'
+  surface = '#e4eef4'
+  secondary = '#1b2932'
   accent = '#00578a'
 
 [params.schema]
