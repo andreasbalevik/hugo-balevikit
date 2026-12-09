@@ -11,21 +11,31 @@ colors:
 typography:
   display:
     fontFamily: "Inter, system-ui, -apple-system, sans-serif"
-    fontSize: "clamp(1.875rem, 4vw, 3rem)"
-    fontWeight: 500
-    lineHeight: 1.2
-    letterSpacing: "-0.015em"
+    fontSize: "2.25rem / 3rem / 3.75rem"
+    fontWeight: 600
+    lineHeight: 1.1
+    letterSpacing: "-0.02em"
   headline:
     fontFamily: "Inter, system-ui, -apple-system, sans-serif"
-    fontSize: "clamp(1.5rem, 3vw, 2.25rem)"
-    fontWeight: 500
-    lineHeight: 1.2
-    letterSpacing: "-0.015em"
+    fontSize: "1.875rem / 2.25rem / 3rem"
+    fontWeight: 600
+    lineHeight: 1.15
+    letterSpacing: "-0.02em"
+  lead:
+    fontFamily: "Inter, system-ui, -apple-system, sans-serif"
+    fontSize: "1.25rem / 1.5rem"
+    fontWeight: 400
+    lineHeight: 1.625
+  action:
+    fontFamily: "Inter, system-ui, -apple-system, sans-serif"
+    fontSize: "1.25rem / 1.5rem"
+    fontWeight: 600
+    lineHeight: 1.3
   title:
     fontFamily: "Inter, system-ui, -apple-system, sans-serif"
     fontSize: "1.125rem"
-    fontWeight: 500
-    lineHeight: 1.625
+    fontWeight: 600
+    lineHeight: 1.375
   body:
     fontFamily: "Inter, system-ui, -apple-system, sans-serif"
     fontSize: "1rem"
@@ -100,7 +110,7 @@ med den.
 **Key Characteristics:**
 
 - kjølig fjordblå aksent mot hvite og mørke nøytraler
-- Inter med moderate vekter og balanserte overskrifter
+- Inter med halvfete overskrifter og balanserte overskrifter
 - flate overflater med konsistente 1px kanter; skygge bare som respons på hover
 - tydelig responsiv rytme fremfor dekorativ kompleksitet
 
@@ -183,28 +193,48 @@ farger.
 
 ## Typography
 
-**Display Font:** Inter (med system-ui, -apple-system, sans-serif fallback)
+**Display Font:** Inter med system-ui, -apple-system, sans-serif fallback —
+første familie i stacken er `Inter`, men se «Rendret font» under.
 
-**Body Font:** Inter (med system-ui, -apple-system, sans-serif fallback)
+**Body Font:** Samme stack som Display; nettstedet bruker én familie.
 
-**Character:** Typografien er saklig og luftig. Medium overskrifter gir
-hierarki uten å bli tunge, mens brødtekst prioriterer lesbarhet og en rolig
-linjehøyde.
+**Character:** Typografien er saklig og luftig. Halvfete overskrifter gir et
+tydelig hierarki, mens brødtekst prioriterer lesbarhet og en rolig linjehøyde.
+
+**Rendret font:** Fontstakken i temaet begynner med `Inter`, men nettstedet
+laster ingen fontfil og har ingen `@font-face`. Alle flater rendres derfor med
+systemfonten (`system-ui`: SF Pro på macOS, Segoe UI på Windows, Roboto på
+Android). Vektene 400 og 600 finnes i alle tre, så hierarkiet står, men
+bokstavformene varierer med operativsystemet.
 
 ### Hierarchy
 
-- **Display** (500, 30/36/48px, 1.2): Hovedoverskrift i hero.
-- **Headline** (500, 24/30/36px, 1.2): Seksjonsoverskrifter i fjordblå.
-- **Title** (500, 18px, 1.625): FAQ-spørsmål og referansenavn.
-- **Body** (400, 16px, 1.625): Svar og forklaringer. Støttetekst bruker 18px,
-  og ledetekster i hero og «Hva vi jobber for» bruker 20–24px.
-- **Label** (400, 14px, 0.1em, store bokstaver): Etiketter over kontaktdetaljer.
-  Handlingstekst i knapper og kontaktlenker bruker vekt 600.
+Skalaen har sju roller. Hver rolle skiller seg fra naboen i både størrelse og
+vekt, og bare disse trinnene brukes:
+
+| Rolle | px (base / md / lg) | Vekt | Linjehøyde | Bruk |
+| --- | --- | --- | --- | --- |
+| Display | 36 / 48 / 60 | 600 | 1.1 | Hovedoverskrift i hero og på innholdssider |
+| Headline | 30 / 36 / 48 | 600 | 1.15 | Seksjonsoverskrifter i fjordblå |
+| Action | 20 / 24 | 600 | 1.3 | Kontaktlenker og boksenes handlingsoverskrift |
+| Lead | 20 / 24 | 400 | 1.625 | Ledetekst under seksjonsoverskrift |
+| Title | 18 | 600 | 1.375 | FAQ-spørsmål og referansenavn |
+| Body | 16 | 400 | 1.625 | Svar, forklaringer og metadata |
+| Label | 14 | 400 | 1.5 + 0.1em | Etiketter over kontaktdetaljer |
+
+Trinnene er 14 → 16 → 18 → 20/24 → 30/36/48 → 36/48/60, altså minst 1,25×
+mellom hvert nivå i samme kolonne. Overskrifter bruker vekt 600; brødtekst 400.
+`font-bold` (700) er fortsatt ikke i bruk.
+
+**Mål:** Lead og beskrivelser holdes innenfor 672–768px (64 tegn ved 24px).
+Brødtekst i `prose` ligger i en 672px kolonne, som ved 16px gir 67 tegn per
+linje. Display og Headline får ikke gå bredere enn 896px.
 
 ### Named Rules
 
 **The Quiet Hierarchy Rule.** Bruk størrelse, vekt og luft for å skille nivåer.
 Ikke legg til ekstra fonter, dekorativ tekst eller unødvendig fet skrift.
+Overskrifter holder vekt 600, aldri 700.
 
 ## Layout
 
@@ -215,8 +245,8 @@ sidepadding og 48px vertikal padding som standard, 64px vertikal padding fra
 vertikal padding fra 768px.
 
 Innholdet er én sentrert kolonne på alle bredder, uten kolonnegrid. Tekst og
-FAQ ligger i en smal kolonne (768px), kontaktkortet og referanselisten i en
-smalere (672px). Mellom seksjonsoverskrift og
+FAQ ligger i en smal kolonne (768px), brødteksten i `prose` og kontaktkortet
+og referanselisten i en smalere (672px). Mellom seksjonsoverskrift og
 innhold er det 48–64px. Navigasjonen er 69px høy og scroller bort med siden
 (ikke klebrig); `scroll-padding-top: 80px` ligger i temaet.
 
@@ -269,7 +299,7 @@ Knappene er tydelige, tekstbaserte handlinger med rolig overgang.
 
 Lenker utenfor navigasjonen er fjordblå og skal kunne skilles fra vanlig tekst
 uten at farge er eneste signal. Referanselenker har en vedvarende understrek
-(4px offset, fjordblå ved 40 %, full styrke på hover). Kontaktlenker er 20px,
+(4px offset, fjordblå ved 40 %, full styrke på hover). Kontaktlenker er 20/24px,
 vekt 600, med minst 44px trykkflate.
 
 ### Cards / Containers
