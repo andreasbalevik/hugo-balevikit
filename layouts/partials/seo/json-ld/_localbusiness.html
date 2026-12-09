@@ -24,19 +24,20 @@
     "addressRegion": "{{ .Site.Params.business.region }}",
     "postalCode": "{{ .Site.Params.business.postalCode }}",
     "addressCountry": "{{ .Site.Params.business.country }}"
-  },
-  {{ if and .Site.Params.latitude .Site.Params.longitude }}"geo": {
+  }
+  {{ if and .Site.Params.latitude .Site.Params.longitude }}, "geo": {
     "@type": "GeoCoordinates",
     "latitude": "{{ .Site.Params.latitude }}",
     "longitude": "{{ .Site.Params.longitude }}"
-  },
+  }
   {{ end }}
-  "areaServed": [
-    {{ $areas := split .Site.Params.serviceArea ", " }}
+  {{ with .Site.Params.serviceArea }}, "areaServed": [
+    {{ $areas := split . ", " }}
     {{ range $i, $area := $areas }}{{ if $i }},{{ end }}
     { "@type": "AdministrativeArea", "name": "{{ $area }}" }
     {{ end }}
   ]
+  {{ end }}
 }
 </script>
 {{ end }}

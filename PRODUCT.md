@@ -8,7 +8,7 @@ web
 
 ## Users
 
-Primærbrukeren er en bedrift i Vestland, ofte liten til mellomstor, som ønsker
+Primærbrukeren er en bedrift, ofte liten til mellomstor, som ønsker
 en tydelig nettside og en enkel vei fra behov til løsning. Besøkeren vil
 forstå hva Balevik IT & Service tilbyr og be om et uforpliktende pristilbud.
 
@@ -16,18 +16,18 @@ forstå hva Balevik IT & Service tilbyr og be om et uforpliktende pristilbud.
 
 Nettsiden presenterer enkle nettsider som hovedtilbud, og skreddersydde
 webløsninger når kunden trenger mer funksjonalitet. Hovedbudskapet er
-«Enkle nettsider for bedrifter i Vestland». Den gjør det enkelt å be om et
+«Enkle nettsider for bedrifter». Den gjør det enkelt å be om et
 uforpliktende pristilbud på e-post eller telefon. Suksess er at besøkeren raskt
 forstår tilbudet og finner en tydelig vei til kontakt.
 
 ## Positioning
 
-Posisjonen er enkle nettsider for bedrifter i Vestland, bygget med åpen
+Posisjonen er enkle nettsider for bedrifter, bygget med åpen
 teknologi som statiske nettsider: ingen plattformlisens, færre deler som kan gå
 galt og lite å vedlikeholde. Vi lover ingen konkrete kostnader, men ser alltid
-etter løsninger som dekker behovet og holder kostnadene nede. Samarbeidet kan
-skje lokalt eller digitalt. Ved behov utvikler vi skreddersydd
-webfunksjonalitet som del av nettsiden eller som en egen løsning.
+etter løsninger som dekker behovet og holder kostnadene nede. Ved behov
+utvikler vi skreddersydd webfunksjonalitet som del av nettsiden eller som en
+egen løsning.
 Prototyping, MVP og IT-konsultasjon er fortsatt ikke egne tilbud på nettsiden.
 
 ## Operating Context
@@ -77,8 +77,8 @@ Prototyping, MVP og IT-konsultasjon er fortsatt ikke egne tilbud på nettsiden.
 
 - Kundeoversikt og eventuelle eksterne kundelenker finnes i
   `layouts/partials/sections/referanser.html`.
-- Geografisk område og spørsmål og svar finnes i `content/_index.md`.
-- E-post, telefon, organisasjonsnummer og tjenesteområde finnes i
+- Spørsmål og svar finnes i `content/_index.md`.
+- E-post, telefon, organisasjonsnummer og firmaets adresse finnes i
   `hugo.toml`.
 - Hero-bildet finnes lokalt i `assets/images/hero-technology.jpg`.
 - Det finnes ingen bekreftede testimonials, resultatmålinger eller andre
@@ -90,7 +90,7 @@ Prototyping, MVP og IT-konsultasjon er fortsatt ikke egne tilbud på nettsiden.
 2. Hjelp besøkeren å forstå tilbudet og ta kontakt uten unødvendige valg.
 3. Velg den minste tekniske løsningen som dekker behovet.
 4. Bygg løsninger som er lette å drifte og utvide.
-5. Behold Vestland-forankringen og bruk bare bekreftede kunder, erfaringer,
+5. Ikke presiser geografisk dekning. Bruk bare bekreftede kunder, erfaringer,
    priser og resultater.
 
 ## Accessibility & Inclusion

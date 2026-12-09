@@ -1,6 +1,6 @@
 ---
 name: Balevik IT & Service
-description: Enkle nettsider for bedrifter i Vestland.
+description: Enkle nettsider for bedrifter.
 colors:
   primary: "oklch(44% 0.11 244)"
   neutral-bg: "#ffffff"
