@@ -14,11 +14,11 @@ forstå hva Balevik IT & Service tilbyr og be om et uforpliktende pristilbud.
 
 ## Product Purpose
 
-Nettsiden selger ett tilbud: enkle nettsider for bedrifter i Vestland.
-Hovedbudskapet er «Enkle nettsider for bedrifter i Vestland. Du forteller om
-bedriften din. Vi bygger resten.» Nettsiden gjør prosessen forståelig og gjør
-det enkelt å be om et uforpliktende pristilbud på e-post eller telefon. Suksess
-er at besøkeren raskt forstår tilbudet og finner en tydelig vei til kontakt.
+Nettsiden presenterer enkle nettsider som hovedtilbud, og skreddersydde
+webløsninger når kunden trenger mer funksjonalitet. Hovedbudskapet er
+«Enkle nettsider for bedrifter i Vestland». Den gjør det enkelt å be om et
+uforpliktende pristilbud på e-post eller telefon. Suksess er at besøkeren raskt
+forstår tilbudet og finner en tydelig vei til kontakt.
 
 ## Positioning
 
@@ -26,8 +26,9 @@ Posisjonen er enkle nettsider for bedrifter i Vestland, bygget med åpen
 teknologi som statiske nettsider: ingen plattformlisens, færre deler som kan gå
 galt og lite å vedlikeholde. Vi lover ingen konkrete kostnader, men ser alltid
 etter løsninger som dekker behovet og holder kostnadene nede. Samarbeidet kan
-skje lokalt eller digitalt. Prototyping, MVP og IT-konsultasjon er bevisst
-fjernet fra nettsiden.
+skje lokalt eller digitalt. Ved behov utvikler vi skreddersydd
+webfunksjonalitet som del av nettsiden eller som en egen løsning.
+Prototyping, MVP og IT-konsultasjon er fortsatt ikke egne tilbud på nettsiden.
 
 ## Operating Context
 

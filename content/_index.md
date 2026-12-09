@@ -1,24 +1,27 @@
 ---
 title: "Enkle nettsider for bedrifter i Vestland – Balevik IT & Service"
-description: "Enkle nettsider for bedrifter i Vestland. Du forteller om bedriften din, vi bygger resten. Få et uforpliktende pristilbud."
+description: "Enkle nettsider for bedrifter i Vestland og skreddersydde webløsninger når du trenger mer funksjonalitet. Få et uforpliktende pristilbud."
 keywords:
   - "nettsider for bedrifter i Vestland"
   - "lage nettside Vestland"
   - "statiske nettsider"
   - "enkel nettside for bedrift"
+  - "skreddersydde webløsninger"
 service: true
-service_type: "Utvikling av enkle nettsider for bedrifter i Vestland"
+service_type: "Utvikling av nettsider og skreddersydde webløsninger"
 area_served:
   - "Vestland"
 faq:
   - question: "Hva er en statisk nettside?"
     answer: "En statisk nettside består av ferdige filer som leveres direkte til besøkeren, uten database eller utvidelser som må kjøre på en server."
   - question: "Må nettsiden oppgraderes jevnlig?"
-    answer: "Ikke på samme måte som plattformer med temaer og utvidelser. Siden består av ferdige filer, så det er lite som må følges opp. Trenger du nytt innhold eller nye funksjoner senere, bygger vi en ny versjon."
+    answer: "En statisk nettside har få tekniske deler å følge opp. Trenger du nytt innhold eller nye funksjoner, bygger vi en ny versjon. Løsninger med CMS eller annen funksjonalitet kan kreve løpende vedlikehold."
   - question: "Kan jeg oppdatere innholdet selv?"
-    answer: "Det avhenger av behovet ditt. Vi kan sette opp et enkelt publiseringsverktøy (CMS) der du redigerer tekst og bilder selv, eller du kan sende oss endringen så oppdaterer vi siden for deg."
-  - question: "Hva koster en nettside?"
-    answer: "Det avhenger av omfang og behov. Du forteller om bedriften din, så får du et uforpliktende pristilbud."
+    answer: "Ja, hvis vi setter opp et enkelt publiseringsverktøy (CMS). Du kan også sende oss endringene, så oppdaterer vi siden for deg."
+  - question: "Kan dere lage mer enn en vanlig nettside?"
+    answer: "Ja. Vi utvikler funksjonalitet tilpasset måten dere jobber på, som del av nettsiden eller som en egen webløsning. Omfang og pris avtales ut fra behovet."
+  - question: "Hva koster en nettside eller webløsning?"
+    answer: "Prisen avhenger av omfang og funksjonalitet. Fortell hva du trenger, så får du et uforpliktende pristilbud."
   - question: "Jobber dere bare lokalt?"
     answer: "Vi jobber med bedrifter i hele Vestland. Samarbeidet kan skje lokalt eller digitalt."
 ---

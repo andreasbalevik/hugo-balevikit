@@ -1,6 +1,6 @@
 # Balevik IT & Service
 
-> Balevik IT & Service lager enkle nettsider for bedrifter i Vestland. Du forteller om bedriften din, vi bygger resten.
+> Balevik IT & Service lager enkle nettsider for bedrifter i Vestland og skreddersydde webløsninger når du trenger mer funksjonalitet.
 
 ## Company
 
@@ -16,7 +16,9 @@
 
 - Simple business websites for small companies
 - Static websites built with open technology
+- Custom web functionality, as part of a website or as a standalone web solution; scope and pricing agreed according to the customer's needs
 - Content updates: either a simple publishing tool (CMS) or manual updates by us, depending on the customer's needs
+- Solutions with a CMS or other functionality may require ongoing maintenance
 
 ## Coverage
 
