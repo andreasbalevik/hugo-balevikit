@@ -1,8 +1,8 @@
 {
   "files": [
-    "public/**/*.html"
+    "layouts/partials/impeccable-live.html"
   ],
-  "insertBefore": "</body>",
+  "insertBefore": "<!-- impeccable-live -->",
   "commentSyntax": "html",
   "cspChecked": true
 }

@@ -2,19 +2,57 @@
    temaets README peker på denne overstyringen, og Tailwind beregner
    alfavarianter (bg-primary/10 osv.) fra verdien ved byggetid. Samme verdi er
    deklarert som [params.design].accent i hugo.toml, som gir temaets
-   --color-primary, --color-on-accent og kontrastsjekk på bygget. */
+   --color-primary, --color-on-accent og kontrastsjekk på bygget.
+
+   Typografien bruker temaets roller med nettstedets egne størrelser og vekter. */
 
 @theme {
   --color-primary: oklch(44% 0.11 244);
+  --text-display-lg-mobile: 2.375rem;
+  --text-display-lg: 3.25rem;
+  --text-display-lg-mobile--font-weight: 500;
+  --text-display-lg--font-weight: 500;
+  --text-headline-lg-mobile: 1.875rem;
+  --text-headline-lg: 2.375rem;
+  --text-headline-md: 1.625rem;
+  --text-headline-lg-mobile--font-weight: 500;
+  --text-headline-lg--font-weight: 500;
+  --text-headline-md--font-weight: 500;
+  --text-body-md: 1.125rem;
+  --text-body-lg: 1.25rem;
+  --text-body-md--font-weight: 400;
+  --text-body-lg--font-weight: 400;
+  --text-label-sm--font-weight: 400;
 }
 
-/* Prose-overskrifter følger nettstedets overskriftsvekt (600). Temaets regel
-   ligger utenfor @layer, så denne må også gjøre det for å vinne på rekkefølge. */
-.prose :where(h1, h2, h3, h4, h5, h6):not(:where([class~="not-prose"] *)) {
-  font-weight: 600;
+.prose {
+  font-size: var(--text-body-md);
+  font-weight: 400;
+
+  & :where(h4, h5, h6):not(:where([class~="not-prose"] *)) {
+    font-weight: var(--tw-font-weight, 500);
+  }
+}
+#hero h1,
+#hero p {
+  text-shadow: 0 2px 8px rgb(0 25 43 / 0.4);
+}
+
+#kontakt form {
+  caret-color: var(--color-primary);
+}
+
+::selection {
+  background: var(--color-primary);
+  color: white;
 }
 
 @layer base {
+  body {
+    font-weight: 400;
+    overflow-wrap: anywhere;
+  }
+
   :where(a, button, summary):focus-visible {
     outline: 2px solid currentColor;
     outline-offset: 3px;
@@ -33,5 +71,31 @@
       scroll-behavior: auto !important;
       transition-duration: 0.01ms !important;
     }
+  }
+}
+
+/* Streken mellom stegene i «Slik blir nettsiden til» tegnes opp når seksjonen
+   kommer i syne. Nettlesere uten scroll-styrt animasjon viser den ferdig. */
+.ide-connector {
+  transform-origin: left center;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .ide-connector {
+      animation: ide-draw linear both;
+      animation-timeline: view();
+      animation-range: entry 15% cover 30%;
+    }
+  }
+}
+
+@keyframes ide-draw {
+  from {
+    transform: scaleX(0);
+  }
+
+  to {
+    transform: scaleX(1);
   }
 }

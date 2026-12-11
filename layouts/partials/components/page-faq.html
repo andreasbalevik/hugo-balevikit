@@ -1,8 +1,8 @@
 {{/* Renders FAQ answers on content pages so readers and search engines see the same key answers. */}}
 {{ with .Params.faq }}
 <section class="mt-16 border-t border-primary/15 pt-12">
-  <div class="max-w-3xl">
-    <h2 class="text-3xl md:text-4xl lg:text-5xl font-semibold leading-[1.15] tracking-[-0.02em] text-balance mt-0 mb-6 text-primary">Vanlige spørsmål</h2>
+  <div>
+    <h2 class="text-headline-lg-mobile lg:text-headline-lg text-balance text-center mt-0 mb-6 text-primary">Vanlige spørsmål</h2>
     {{ partial "components/faq-list.html" . }}
   </div>
 </section>

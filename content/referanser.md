@@ -1,0 +1,27 @@
+---
+title: "Løsninger vi har levert"
+description: "Et utvalg av nettsider og andre løsninger vi har laget."
+layout: referanser
+prosjekter:
+  - navn: "Balestrand Fjord Angling"
+    tekst: "Nettside som presenterer fisketurer og båtturer på Sognefjorden."
+    url: "https://balestrandfjordangling.com"
+    bilde: "images/references/balestrand-fjord-angling.png"
+  - navn: "Fjord Apartments"
+    tekst: "Nettside som presenterer leiligheter i Balestrand og aktiviteter i området."
+    url: "https://fjordapartments.no"
+    bilde: "images/references/fjord-apartments.png"
+  - navn: "Leikanger Skytterlag"
+    tekst: "Ammunisjonsutlevering og lagerføring for laget, med egen innlogging."
+    merkelapp: "Intern løsning"
+    bilde: "images/references/leikanger-skytterlag.png"
+  - navn: "Balholm Bilutleige"
+    tekst: "Nettside for Balholm Bilutleige, som leide ut biler i Balestrand."
+    merkelapp: "Avviklet"
+  - navn: "Buene Rørservice"
+    tekst: "Vi laget en nettside for Buene Rørservice."
+    merkelapp: "Avviklet"
+  - navn: "Vestland Tømrerteam"
+    tekst: "Vi laget en nettside for Vestland Tømrerteam."
+    merkelapp: "Avviklet"
+---

@@ -1,0 +1,26 @@
+<section id="drift" aria-labelledby="drift-heading" class="bg-white">
+    <div class="container">
+        <div class="bg-primary bg-linear-to-br from-primary to-secondary/30 text-white rounded-lg p-6 sm:p-8 md:p-12">
+            <div class="text-center mb-8">
+                <h2 id="drift-heading" class="text-headline-lg-mobile lg:text-headline-lg text-balance mt-0 mb-4 text-white">Du velger selv hvem som drifter nettsiden</h2>
+                <p class="text-body-md text-pretty max-w-3xl mx-auto my-0">Du eier domenet og kjøper nettsiden én gang. Velg om vi skal ta oss av driften, eller om du vil gjøre det selv. Begge valg avtales i en driftsavtale uten bindingstid.</p>
+            </div>
+            <div class="grid gap-8 md:gap-12 md:grid-cols-2 text-body-md text-pretty">
+                <div class="border-t border-white/30 pt-6">
+                    <div class="flex items-center gap-3 mb-3">
+                        {{ partial "components/icon.html" (dict "name" "server-stack" "class" "size-7 shrink-0") }}
+                        <h3 class="text-title-md my-0 text-white">Vi tar oss av hele pakken</h3>
+                    </div>
+                    <p class="my-0">Vi ordner plassen nettsiden ligger på, og tar oss av vedlikehold og oppdateringer.</p>
+                </div>
+                <div class="border-t border-white/30 pt-6">
+                    <div class="flex items-center gap-3 mb-3">
+                        {{ partial "components/icon.html" (dict "name" "cog-6-tooth" "class" "size-7 shrink-0") }}
+                        <h3 class="text-title-md my-0 text-white">Du ordner driften selv</h3>
+                    </div>
+                    <p class="my-0">Du velger leverandør og ordner plassen nettsiden ligger på. Vi leverer siden klar til publisering og hjelper gjerne med oppsettet.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

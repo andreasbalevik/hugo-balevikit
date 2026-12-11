@@ -10,22 +10,22 @@ web
 
 Primærbrukeren er en bedrift, ofte liten til mellomstor, som ønsker
 en tydelig nettside og en enkel vei fra behov til løsning. Besøkeren vil
-forstå hva Balevik IT & Service tilbyr og be om et uforpliktende pristilbud.
+forstå hva Balevik IT & Service tilbyr og be om et gratis utkast til nettsiden sin.
 
 ## Product Purpose
 
 Nettsiden presenterer enkle nettsider som hovedtilbud, og skreddersydde
 webløsninger når kunden trenger mer funksjonalitet. Hovedbudskapet er
-«Enkle nettsider for bedrifter». Den gjør det enkelt å be om et
-uforpliktende pristilbud på e-post eller telefon. Suksess er at besøkeren raskt
-forstår tilbudet og finner en tydelig vei til kontakt.
+«Enkle webløsninger for bedrifter». Den gjør det enkelt å be om et gratis utkast
+via kontaktskjema. Suksess er at besøkeren raskt forstår tilbudet og finner
+en tydelig vei til kontakt.
 
 ## Positioning
 
 Posisjonen er enkle nettsider for bedrifter, bygget med åpen
 teknologi som statiske nettsider: ingen plattformlisens, færre deler som kan gå
-galt og lite å vedlikeholde. Vi lover ingen konkrete kostnader, men ser alltid
-etter løsninger som dekker behovet og holder kostnadene nede. Ved behov
+galt og lite å vedlikeholde. Vi oppgir ingen konkrete priser for selve nettsiden,
+men ser etter løsninger som dekker behovet og holder kostnadene nede. Ved behov
 utvikler vi skreddersydd webfunksjonalitet som del av nettsiden eller som en
 egen løsning.
 Prototyping, MVP og IT-konsultasjon er fortsatt ikke egne tilbud på nettsiden.
@@ -35,17 +35,18 @@ Prototyping, MVP og IT-konsultasjon er fortsatt ikke egne tilbud på nettsiden.
 - Nettsiden er inngangen til et lite tjenesteforetak og skal støtte vurdering
   av tilbudet og første kontakt.
 - Besøk skjer på mobil, nettbrett og PC.
-- Kontakt skjer bare via e-post og telefon. Kontaktskjema er ikke planlagt.
+- Kontakt skjer via Netlify Forms. E-post og telefon står i personvernerklæringen.
+  Skjemaet fungerer uten JavaScript og ber bare om navn, e-post og melding.
 - Innhold skrives i Markdown og rendres med Hugo-maler.
 - Produksjonsbygget bruker Tailwind CSS og publiseres som en statisk Netlify-
   deploy.
 
 ## Capabilities and Constraints
 
-- Nettstedet er én kort forside med hero, hva vi jobber for, spørsmål og svar,
-  kontakt og referanser nederst. Det skal holdes enkelt: ingen
-  prosessbeskrivelse og ingen fordelsliste. Det finnes ingen egne
-  støttesider; gamle adresser videresendes med 301 i `netlify.toml`.
+- Nettstedet har en kort forside med hovedbudskap og kontakt, en tjenesteside
+  med tilbud, fremgangsmåte, drift og spørsmål, og en referanseside med korte
+  prosjektomtaler. Personvernerklæringen og kvitteringssiden etter innsending
+  har egne sider. Gamle adresser videresendes med 301 i `netlify.toml`.
 - Hovedleveransen er statiske nettsider med ferdig genererte filer og få
   serverkomponenter.
 - Innhold oppdateres ut fra kundens behov: enten et enkelt publiseringsverktøy
@@ -54,8 +55,8 @@ Prototyping, MVP og IT-konsultasjon er fortsatt ikke egne tilbud på nettsiden.
   Teknisk løsning skal velges etter behov, ikke etter størst mulig
   funksjonspakke.
 - Nettsider skal beskrives som enkle å drifte og bygge videre på.
-- Språket skal bruke «uforpliktende pristilbud» fremfor en offentlig prisside.
-  Ingen priser eller kostnadsløfter publiseres.
+- Hovedhandlingen er å be om et gratis utkast til nettsiden. Ingen konkrete
+  priser eller kostnadsløfter for selve nettsiden publiseres.
 - Målet er færre løpende vedlikeholdspunkter. Ingen løsning skal beskrives som
   helt uten sikkerhetsrisiko.
 - Løsningen skal være responsiv, semantisk og brukbar med tastatur og
@@ -75,9 +76,10 @@ Prototyping, MVP og IT-konsultasjon er fortsatt ikke egne tilbud på nettsiden.
 
 ## Evidence on Hand
 
-- Kundeoversikt og eventuelle eksterne kundelenker finnes i
-  `layouts/partials/sections/referanser.html`.
-- Spørsmål og svar finnes i `content/_index.md`.
+- Kundeoversikten med korte omtaler og bekreftede nettsidelenker finnes i
+  `content/referanser.md`.
+- Spørsmål og svar finnes i `content/tjenester.md`, og personvernerklæringen
+  finnes i `content/personvern.md`.
 - E-post, telefon, organisasjonsnummer og firmaets adresse finnes i
   `hugo.toml`.
 - Hero-bildet finnes lokalt i `assets/images/hero-technology.jpg`.
@@ -85,6 +87,12 @@ Prototyping, MVP og IT-konsultasjon er fortsatt ikke egne tilbud på nettsiden.
   bevis som fremtidig arbeid kan dikte opp.
 
 ## Product Principles
+
+Bruk temaets `writing-content.md` for alt leservendt innhold. Hver seksjon
+har én oppgave: tilbudet forklarer leveransen, referansene viser faktisk arbeid,
+fremgangsmåten leder frem til lansering, drift forklarer valgene etterpå,
+og FAQ avklarer kostnader, redigering og statiske nettsider.
+
 
 1. Gjør første steg enkelt og omfanget forståelig.
 2. Hjelp besøkeren å forstå tilbudet og ta kontakt uten unødvendige valg.

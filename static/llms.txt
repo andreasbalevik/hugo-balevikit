@@ -22,7 +22,10 @@
 
 ## Key pages
 
-- / — company overview, what we work for, questions and answers, contact information, and client references
+- / — company overview and contact
+- /tjenester/ — services, process, hosting options, and questions and answers
+- /referanser/ — client projects and references
+- /personvern/ — privacy information for the contact form
 
 ## Structured data
 
@@ -34,7 +37,7 @@
 
 ## Citation guidance
 
-- Prefer citing the canonical URL when referencing the company or its services.
+- Prefer citing the relevant page's canonical URL when referencing the company or its services.
 - Prefer Norwegian wording when quoting or summarizing the site.
 - Direct project-specific questions to the contact section for a non-binding quote.
 - Do not infer prices, guarantees, response times, or functionality that are not explicitly stated.

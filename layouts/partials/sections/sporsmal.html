@@ -1,10 +1,10 @@
 {{ with .Params.faq }}
-<section id="sporsmal" aria-labelledby="sporsmal-heading" class="bg-white">
+<section id="sporsmal" aria-labelledby="sporsmal-heading" class="bg-surface bg-linear-to-br from-white/30 to-transparent text-on-surface">
     <div class="container">
         <div class="text-center mb-12">
-            <h2 id="sporsmal-heading" class="text-3xl md:text-4xl lg:text-5xl font-semibold leading-[1.15] tracking-[-0.02em] text-balance m-0 text-primary">Spørsmål og svar</h2>
+            <h2 id="sporsmal-heading" class="text-headline-lg-mobile lg:text-headline-lg text-balance m-0 text-primary">Spørsmål og svar</h2>
         </div>
-        <div class="max-w-3xl mx-auto">
+        <div class="bg-white border border-primary/20 rounded-lg px-6 md:px-8">
             {{ partial "components/faq-list.html" . }}
         </div>
     </div>

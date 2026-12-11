@@ -1,29 +1,32 @@
-<section id="kontakt" aria-labelledby="kontakt-heading" class="bg-surface text-on-surface">
+<section id="kontakt" aria-labelledby="kontakt-heading" class="bg-white text-on-dominant">
     <div class="container">
-        <div class="text-center mb-16">
-            <h2 id="kontakt-heading" class="text-3xl md:text-4xl lg:text-5xl font-semibold leading-[1.15] tracking-[-0.02em] text-balance mt-0 mb-6 text-primary">Få et uforpliktende pristilbud</h2>
-            <p class="text-xl md:text-2xl leading-relaxed text-pretty max-w-2xl mx-auto">Fortell kort om bedriften din og hva du trenger. Vi svarer med et forslag til hvordan vi kan hjelpe.</p>
-        </div>
-
-        <div class="max-w-2xl mx-auto bg-white border border-primary/20 rounded-lg p-8 md:p-12 text-center">
-            <div class="space-y-8">
-                <div>
-                    <p class="text-sm text-gray-700 uppercase tracking-widest mb-3">E-post</p>
-                    <a href="mailto:{{ .Site.Params.email }}" class="inline-block py-2 text-xl md:text-2xl font-semibold leading-[1.3] text-primary hover:text-primary/80 transition-colors break-all rounded focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
-                        {{ .Site.Params.email }}
-                    </a>
-                </div>
-
-                <div class="border-t border-primary/20 pt-8">
-                    <p class="text-sm text-gray-700 uppercase tracking-widest mb-3">Telefon</p>
-                    <a href="tel:{{ .Site.Params.phone | replaceRE `\s` `` }}" class="inline-block py-2 text-xl md:text-2xl font-semibold leading-[1.3] text-primary hover:text-primary/80 transition-colors rounded focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
-                        {{ .Site.Params.phone }}
-                    </a>
-                </div>
-
-                <div class="border-t border-primary/20 pt-8">
-                    <p class="text-sm text-gray-700">Vi svarer på hverdager.</p>
-                </div>
+        <div class="grid gap-10 md:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] md:gap-16 md:items-start">
+            <div>
+                <h2 id="kontakt-heading" class="text-headline-lg-mobile lg:text-headline-lg text-balance mt-0 mb-6 text-primary">Fortell meg hva jeg kan hjelpe deg med</h2>
+                <p class="text-body-md text-pretty mb-0 max-w-md">Fortell kort om bedriften, hva du trenger og om du har en nettside fra før. Da har vi nok til å lage et utkast du kan se på.</p>
+            </div>
+            <div class="md:border-l md:border-primary/20 md:pl-16">
+                <form name="kontakt" method="POST" action="{{ "takk/" | relURL }}" data-netlify="true" netlify-honeypot="bot-field" aria-labelledby="kontakt-heading" aria-describedby="kontakt-personvern" class="grid gap-6 md:grid-cols-2 text-left">
+                    <input type="hidden" name="form-name" value="kontakt">
+                    <p hidden>
+                        <label>La dette feltet stå tomt: <input name="bot-field" type="text" tabindex="-1" autocomplete="off"></label>
+                    </p>
+                    <div>
+                        <label for="kontakt-navn" class="block text-label-lg mb-2">Navn <span aria-hidden="true">*</span></label>
+                        <input id="kontakt-navn" name="navn" type="text" autocomplete="name" aria-describedby="kontakt-krav" required class="w-full min-h-12 bg-white border border-primary rounded-lg px-4 py-3 text-body-md focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+                    </div>
+                    <div>
+                        <label for="kontakt-email" class="block text-label-lg mb-2">E-post <span aria-hidden="true">*</span></label>
+                        <input id="kontakt-email" name="email" type="email" autocomplete="email" aria-describedby="kontakt-krav" required class="w-full min-h-12 bg-white border border-primary rounded-lg px-4 py-3 text-body-md focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+                    </div>
+                    <div class="md:col-span-2">
+                        <label for="kontakt-melding" class="block text-label-lg mb-2">Hva trenger du hjelp med? <span aria-hidden="true">*</span></label>
+                        <p id="kontakt-personvern" class="text-label-sm mt-0 mb-3">Ikke send sensitive opplysninger.</p>
+                        <textarea id="kontakt-melding" name="melding" rows="5" aria-describedby="kontakt-personvern kontakt-krav" required class="w-full resize-y bg-white border border-primary rounded-lg px-4 py-3 text-body-md focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"></textarea>
+                        <p id="kontakt-krav" class="text-label-sm mt-2 mb-0"><span aria-hidden="true">*</span> Må fylles ut</p>
+                    </div>
+                    <button type="submit" class="inline-flex items-center justify-center gap-2 md:col-span-2 justify-self-start w-full sm:w-auto min-h-12 bg-primary text-white text-label-lg px-4 sm:px-8 py-4 rounded-lg transition-colors hover:bg-primary/90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary!">Send {{ partial "components/icon.html" (dict "name" "paper-airplane" "class" "size-5 shrink-0") }}</button>
+                </form>
             </div>
         </div>
     </div>

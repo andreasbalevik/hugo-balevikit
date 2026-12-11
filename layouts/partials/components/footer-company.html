@@ -1,0 +1,7 @@
+{{ with .page.Site.Params.business.name }}
+<p>{{ . }}</p>
+{{ end }}
+{{ with .page.Site.Params.orgnr }}
+<p>{{ i18n "org-number" }}: {{ . }}</p>
+{{ end }}
+<p>{{ .page.Site.Params.location }}</p>

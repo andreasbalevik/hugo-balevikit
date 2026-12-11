@@ -1,0 +1,3 @@
+{{- if and hugo.IsServer (eq (os.Getenv "HUGO_IMPECCABLE_LIVE") "1") (os.FileExists "layouts/partials/impeccable-live.html") }}
+  {{- partial "impeccable-live.html" . }}
+{{- end }}

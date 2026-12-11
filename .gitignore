@@ -4,3 +4,5 @@ node_modules
 hugo_stats.json
 .impeccable/hook.cache.json
 .impeccable/live/server.json
+layouts/partials/impeccable-live.html
+.impeccable/live/public/

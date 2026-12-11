@@ -3,6 +3,7 @@ defaultContentLanguage = 'nb'
 languageCode = 'nb-NO'
 title = 'Balevik IT & Service'
 theme = 'balevikit-tailwindcss-hugo-theme'
+disableKinds = ['taxonomy', 'term']
 
 [build]
   [build.buildStats]
@@ -21,7 +22,7 @@ theme = 'balevikit-tailwindcss-hugo-theme'
     target = 'assets/notwatching/hugo_stats.json'
 
 [params]
-  description = 'Enkle nettsider for bedrifter og skreddersydde webløsninger når du trenger mer funksjonalitet. Få et uforpliktende pristilbud.'
+  description = 'Enkle nettsider for bedrifter og skreddersydde webløsninger når du trenger mer funksjonalitet. Ta kontakt for et gratis utkast.'
   email = 'andreasbalevik@gmail.com'
   phone = '+47 95 12 77 23'
   orgnr = '925316504'
@@ -35,8 +36,31 @@ theme = 'balevikit-tailwindcss-hugo-theme'
   longitude = '7.1003'
   
   logo = 'logo.png'
+  privacyUrl = '/personvern/'
   twitter_card = 'summary_large_image'
   theme_color = '#00578a'
+
+[params.header.primary]
+  label = 'Ta kontakt'
+  url = '/#kontakt'
+  icon = 'mail'
+
+[[params.footer.columns]]
+  title = 'Kontakt oss'
+  text = 'Fortell kort hva du trenger, så lager vi et gratis utkast til nettsiden din.'
+  links = [{ label = 'Ta kontakt', url = '/#kontakt' }]
+
+[[params.footer.columns]]
+  title = 'Snarveger'
+  links = [
+    { label = 'Tjenester', url = '/tjenester/' },
+    { label = 'Referanser', url = '/referanser/' },
+    { label = 'Spørsmål og svar', url = '/tjenester/#sporsmal' },
+  ]
+
+[[params.footer.columns]]
+  title = 'Om oss'
+  partial = "components/footer-company.html"
 
 # Temaets designprofil. Alle nøklene er valgfrie og uavhengige, og de fire
 # fargene er nettstedets egen palett i lag (60–30–10, se DESIGN.md):
@@ -46,8 +70,7 @@ theme = 'balevikit-tailwindcss-hugo-theme'
 #   accent   = fjordblå primærfarge oklch(44% 0.11 244) = #00578a, lag 4
 # Alle fire ligger i samme fargetonefamilie (202–203°), og accent har 7,69:1
 # mot hvit (temaet krever minst 4,5:1 for primærhandlinger).
-# font_body/font_heading er ikke satt: nettstedet har ingen egen fonttoken, og
-# systemfonten gjelder uendret.
+# font_body/font_heading er ikke satt: temaets Inter brukes som standard.
 [params.design]
   dominant = '#ffffff'
   surface = '#e4eef4'
@@ -66,13 +89,17 @@ theme = 'balevikit-tailwindcss-hugo-theme'
 
 [menu]
   [[menu.main]]
-    name = "Kontakt"
-    url = "/#kontakt"
+    name = "Tjenester"
+    url = "/tjenester/"
     weight = 1
   [[menu.main]]
     name = "Referanser"
-    url = "/#referanser"
+    url = "/referanser/"
     weight = 2
+  [[menu.main]]
+    name = "Kontakt"
+    url = "/#kontakt"
+    weight = 3
 
 [sitemap]
   changefreq = 'monthly'
