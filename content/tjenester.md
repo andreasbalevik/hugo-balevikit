@@ -1,5 +1,5 @@
 ---
-title: "Nettsider og løsninger"
+title: "Nettsider og andre webløsninger"
 description: "Se hva vi tilbyr, hvordan vi jobber og hvilke valg du har når nettsiden er ferdig."
 layout: tjenester
 faq:
