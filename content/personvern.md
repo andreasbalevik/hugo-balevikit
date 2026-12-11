@@ -20,7 +20,7 @@ Skjemaet går via Netlify, som også drifter nettstedet. Netlify behandler opply
 
 ## Hvor lenge vi oppbevarer dem
 
-Til henvendelsen er besvart og oppfølgingen er avsluttet. Du kan når som helst be oss slette opplysningene.
+Vi lagrer opplysningene til henvendelsen er besvart og oppfølgingen er avsluttet. Du kan når som helst be oss slette opplysningene.
 
 ## Rettighetene dine
 

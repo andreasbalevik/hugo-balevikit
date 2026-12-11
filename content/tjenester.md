@@ -1,16 +1,16 @@
 ---
-title: "Nettsider og andre webløsninger"
+title: "Nettsider og digitale verktøy"
 description: "Se hva vi tilbyr, hvordan vi jobber og hvilke valg du har når nettsiden er ferdig."
 layout: tjenester
 faq:
   - question: "Hva koster en nettside?"
-    answer: "Prisen avhenger av hva du trenger. I tillegg kan det komme løpende kostnader til domene, hosting og eventuelt et verktøy for å oppdatere innholdet."
+    answer: "Prisen kommer an på omfanget, og vi avtaler alltid rammene før vi setter i gang. Selve nettsiden betaler du for én gang, mens domene, hosting og eventuelt publiseringsverktøy kommer som egne driftskostnader."
   - question: "Eier jeg nettsiden selv?"
-    answer: "Ja. Du eier nettsiden når du har kjøpt den. Du velger om vi skal ta oss av drift og oppdateringer, eller om du vil gjøre det selv."
+    answer: "Ja. Etter kjøpet eier du både nettsiden og innholdet, og du står fritt til å velge hvem som skal drifte og oppdatere den videre."
   - question: "Hva er hosting, og trenger jeg det?"
-    answer: "Hosting er plassen der nettsiden ligger, slik at den er tilgjengelig på nett. Vi kan ordne det for deg, eller du kan velge en annen leverandør og gjøre det selv. Vi hjelper gjerne med oppsettet."
+    answer: "Hosting er serverplassen som gjør at nettsiden ligger ute på nett, og det må alle nettsider ha. Du velger selv om vi skal ordne det for deg, eller om du vil bruke din egen leverandør."
   - question: "Kan jeg endre tekst og bilder selv?"
-    answer: "Ja. Vi kan sette opp et publiseringsverktøy som lar deg gjøre det selv, eller vi kan oppdatere for deg. Et slikt verktøy kan kreve løpende vedlikehold."
+    answer: "Ja. Endrer du innhold jevnlig, setter vi gjerne opp et enkelt publiseringsverktøy for deg. Trenger du bare oppdateringer iblant, er det ofte enklere at vi legger dem inn for deg."
   - question: "Hvorfor lager dere statiske nettsider?"
-    answer: "En statisk nettside består av ferdige filer og trenger vanligvis ikke en database eller et administrasjonspanel. Det gir færre deler å vedlikeholde og færre angrepspunkter. Domene, hosting og eventuelle publiseringsverktøy må fortsatt sikres – ingen nettside er helt risikofri."
+    answer: "Statiske nettsider består av ferdige filer og klarer seg som regel uten database og administrasjonspanel. Det gir raske sider med mindre vedlikehold og færre angrepspunkter, selv om domene, hosting og eventuelle tillegg fortsatt må holdes sikret."
 ---

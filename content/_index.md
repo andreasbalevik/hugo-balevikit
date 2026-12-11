@@ -1,12 +1,12 @@
 ---
 title: "Enkle webløsninger for bedrifter – Balevik IT & Service"
-description: "Enkle nettsider for bedrifter og skreddersydde webløsninger når du trenger mer funksjonalitet. Det første steget er et gratis utkast, uten forpliktelser."
+description: "Nettsider og digitale verktøy for bedrifter. Be om et gratis utkast til nettsiden, uten forpliktelser."
 keywords:
   - "nettsider for bedrifter"
   - "lage nettside"
   - "statiske nettsider"
   - "enkel nettside for bedrift"
-  - "skreddersydde webløsninger"
+  - "digitale verktøy"
 service: true
-service_type: "Utvikling av nettsider og skreddersydde webløsninger"
+service_type: "Utvikling av nettsider og digitale verktøy"
 ---

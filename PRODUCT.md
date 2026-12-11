@@ -14,8 +14,8 @@ forstå hva Balevik IT & Service tilbyr og be om et gratis utkast til nettsiden 
 
 ## Product Purpose
 
-Nettsiden presenterer enkle nettsider som hovedtilbud, og skreddersydde
-webløsninger når kunden trenger mer funksjonalitet. Hovedbudskapet er
+Nettsiden presenterer enkle nettsider som hovedtilbud, og digitale verktøy
+når kunden trenger mer funksjonalitet. Hovedbudskapet er
 «Enkle webløsninger for bedrifter». Den gjør det enkelt å be om et gratis utkast
 via kontaktskjema. Suksess er at besøkeren raskt forstår tilbudet og finner
 en tydelig vei til kontakt.
@@ -26,8 +26,7 @@ Posisjonen er enkle nettsider for bedrifter, bygget med åpen
 teknologi som statiske nettsider: ingen plattformlisens, færre deler som kan gå
 galt og lite å vedlikeholde. Vi oppgir ingen konkrete priser for selve nettsiden,
 men ser etter løsninger som dekker behovet og holder kostnadene nede. Ved behov
-utvikler vi skreddersydd webfunksjonalitet som del av nettsiden eller som en
-egen løsning.
+utvikler vi digitale verktøy som del av nettsiden eller som en egen løsning.
 Prototyping, MVP og IT-konsultasjon er fortsatt ikke egne tilbud på nettsiden.
 
 ## Operating Context

@@ -1,0 +1,4 @@
+<p>
+  <a href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a><br>
+  <a href="tel:{{ replaceRE `[^+0-9]` "" site.Params.phone }}">{{ site.Params.phone }}</a>
+</p>

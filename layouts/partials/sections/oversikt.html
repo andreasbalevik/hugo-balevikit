@@ -1,14 +1,10 @@
 {{- /*
-    Forsidens oversikt: to kort om hva vi lager, og én felles lenkerekke til
-    løsningene. Alle lenkene bruker samme stil og samme pil, slik at veien
-    videre ser lik ut uansett hvor den går.
+    Forsidens oversikt: to kort om hva vi lager, og en kort lenkerekke videre
+    til tjenester, referanser og vanlige spørsmål.
 */ -}}
-{{ $snarveger := slice
-    (dict "label" "Se tjenester" "url" ("tjenester/" | relURL))
-    (dict "label" "Arbeid vi har gjort" "url" ("referanser/" | relURL))
-    (dict "label" "Funksjoner" "url" ("tjenester/#moduler" | relURL))
-    (dict "label" "Slik jobber vi" "url" ("tjenester/#ide-til-losning" | relURL))
-    (dict "label" "Eierskap og drift" "url" ("tjenester/#drift" | relURL))
+{{ $snarveier := slice
+    (dict "label" "Tjenester og fremgangsmåte" "url" ("tjenester/" | relURL))
+    (dict "label" "Tidligere arbeid" "url" ("referanser/" | relURL))
     (dict "label" "Spørsmål og svar" "url" ("tjenester/#sporsmal" | relURL))
 }}
 <section id="hva-vi-jobber-for" aria-labelledby="oversikt-heading" class="bg-surface text-on-surface">
@@ -21,21 +17,21 @@
                     <h3 class="text-title-lg text-primary text-balance my-0">Nettsider for bedrifter</h3>
                 </div>
                 <div class="h-px my-5 bg-primary/20" aria-hidden="true"></div>
-                <p class="text-body-md text-pretty mb-0">Vi lager nettsider som viser hva du tilbyr og hvordan kundene kan nå deg. De fungerer på mobil, nettbrett og PC.</p>
+                <p class="text-body-md text-pretty mb-0">Vi lager oversiktlige nettsider som viser hva bedriften tilbyr, og som gjør det enkelt for kundene å ta kontakt på mobil, nettbrett og PC.</p>
             </article>
             <article class="min-w-0 bg-white border border-primary/20 rounded-md p-6 sm:p-8">
                 <div class="flex items-center gap-3 min-h-[3.9rem]">
                     {{ partial "components/icon.html" (dict "name" "code-bracket-square" "class" "size-7 shrink-0 text-primary") }}
-                    <h3 class="text-title-lg text-primary text-balance my-0">Andre løsninger på nett</h3>
+                    <h3 class="text-title-lg text-primary text-balance my-0">Digitale verktøy</h3>
                 </div>
                 <div class="h-px my-5 bg-primary/20" aria-hidden="true"></div>
-                <p class="text-body-md text-pretty mb-0">Trenger du noe mer, kan vi lage funksjoner for oppgavene dine. De kan være en del av nettsiden eller en egen løsning. Vi avtaler pris og eventuelt vedlikehold ut fra behovet ditt.</p>
+                <p class="text-body-md text-pretty mb-0">Når en vanlig nettside ikke strekker til, utvikler vi verktøy som kalkulatorer, interne løsninger eller koblinger til systemene du bruker.</p>
             </article>
         </div>
         <nav aria-label="Gå videre til løsningene" class="mt-10 border-t border-primary/20 pt-4">
             <ul role="list" class="list-none m-0 p-0 flex flex-wrap justify-center gap-x-8">
-                {{ range $snarveger }}
-                <li>{{ partial "components/link-arrow.html" (dict "label" .label "url" .url) }}</li>
+                {{ range $snarveier }}
+                <li><a href="{{ .url }}" class="inline-flex min-h-11 items-center text-body-md font-semibold text-primary underline decoration-primary/40 underline-offset-4 hover:decoration-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">{{ .label }}</a></li>
                 {{ end }}
             </ul>
         </nav>

@@ -22,11 +22,11 @@ disableKinds = ['taxonomy', 'term']
     target = 'assets/notwatching/hugo_stats.json'
 
 [params]
-  description = 'Enkle nettsider for bedrifter og skreddersydde webløsninger når du trenger mer funksjonalitet. Ta kontakt for et gratis utkast.'
+  description = 'Nettsider og digitale verktøy for bedrifter. Be om et gratis utkast til nettsiden, uten forpliktelser.'
   email = 'andreasbalevik@gmail.com'
   phone = '+47 95 12 77 23'
   orgnr = '925316504'
-  keywords = ['nettsider for bedrifter', 'lage nettside', 'statiske nettsider', 'enkel nettside for bedrift', 'skreddersydde webløsninger']
+  keywords = ['nettsider for bedrifter', 'lage nettside', 'statiske nettsider', 'enkel nettside for bedrift', 'digitale verktøy']
   author = 'Andreas Balevik'
   ogimage = '/brand_image.jpg'
   
@@ -47,11 +47,11 @@ disableKinds = ['taxonomy', 'term']
 
 [[params.footer.columns]]
   title = 'Kontakt oss'
-  text = 'Fortell kort hva du trenger, så lager vi et gratis utkast til nettsiden din.'
+  text = 'Vi svarer på hverdager.'
   links = [{ label = 'Ta kontakt', url = '/#kontakt' }]
 
 [[params.footer.columns]]
-  title = 'Snarveger'
+  title = 'Snarveier'
   links = [
     { label = 'Tjenester', url = '/tjenester/' },
     { label = 'Referanser', url = '/referanser/' },
@@ -96,10 +96,6 @@ disableKinds = ['taxonomy', 'term']
     name = "Referanser"
     url = "/referanser/"
     weight = 2
-  [[menu.main]]
-    name = "Kontakt"
-    url = "/#kontakt"
-    weight = 3
 
 [sitemap]
   changefreq = 'monthly'

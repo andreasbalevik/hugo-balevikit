@@ -1,6 +1,6 @@
 ---
 title: "Løsninger vi har levert"
-description: "Et utvalg av nettsider og andre løsninger vi har laget."
+description: "Et utvalg av nettsider og digitale verktøy vi har laget."
 layout: referanser
 prosjekter:
   - navn: "Balestrand Fjord Angling"
@@ -16,12 +16,12 @@ prosjekter:
     merkelapp: "Intern løsning"
     bilde: "images/references/leikanger-skytterlag.png"
   - navn: "Balholm Bilutleige"
-    tekst: "Nettside for Balholm Bilutleige, som leide ut biler i Balestrand."
+    tekst: "Nettside for utleie av biler i Balestrand."
     merkelapp: "Avviklet"
   - navn: "Buene Rørservice"
-    tekst: "Vi laget en nettside for Buene Rørservice."
+    tekst: "Nettside som presenterte tjenestene og kontaktinformasjonen til bedriften."
     merkelapp: "Avviklet"
   - navn: "Vestland Tømrerteam"
-    tekst: "Vi laget en nettside for Vestland Tømrerteam."
+    tekst: "Nettside som presenterte tjenestene og kontaktinformasjonen til bedriften."
     merkelapp: "Avviklet"
 ---

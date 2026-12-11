@@ -3,18 +3,18 @@
 <div class="container">
   <div class="bg-white border border-gray-200 rounded-lg shadow-sm p-8 md:p-12 max-w-2xl mx-auto text-center">
 
-    <h1 class="text-headline-lg-mobile lg:text-headline-lg text-balance mt-0 mb-4">
-      404 — Siden finnes ikke
+    <h1 class="text-headline-lg-mobile lg:text-headline-lg text-balance mt-0 mb-4 text-primary">
+      404 – Siden finnes ikke
     </h1>
 
     <p class="text-body-md text-pretty text-gray-700 mb-8">
-      Siden du leter etter er flyttet, slettet eller har aldri eksistert.
+      Vi finner ikke denne siden. Den kan være flyttet eller slettet.
     </p>
 
     <a href="{{ site.Home.RelPermalink }}"
-       class="inline-flex items-center gap-2 text-label-lg text-primary hover:underline">
-      <i data-lucide="arrow-left" class="w-5 h-5" aria-hidden="true"></i>
-      {{ i18n "tilbake" | default "Tilbake til forsiden" }}
+       class="inline-flex min-h-11 items-center gap-2 text-body-md font-semibold text-primary underline decoration-primary/40 underline-offset-4 hover:decoration-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+      {{ partial "components/icon.html" (dict "name" "arrow-left" "class" "size-5 shrink-0") }}
+      Tilbake til forsiden
     </a>
 
   </div>
