@@ -8,44 +8,6 @@ colors:
   neutral-body: "#1f2937"
   neutral-muted: "#374151"
   neutral-border: "#e5e7eb"
-typography:
-  display:
-    fontFamily: "Inter, system-ui, -apple-system, sans-serif"
-    fontSize: "2.375rem / 3.25rem"
-    fontWeight: 500
-    lineHeight: "1.12 / 1.1"
-    letterSpacing: "-0.015em / -0.02em"
-  headline:
-    fontFamily: "Inter, system-ui, -apple-system, sans-serif"
-    fontSize: "1.875rem / 2.375rem"
-    fontWeight: 500
-    lineHeight: "1.25 / 1.2"
-    letterSpacing: "-0.005em / -0.01em"
-  lead:
-    fontFamily: "Inter, system-ui, -apple-system, sans-serif"
-    fontSize: "1.25rem"
-    fontWeight: 400
-    lineHeight: 1.6
-  action:
-    fontFamily: "Inter, system-ui, -apple-system, sans-serif"
-    fontSize: "1.5029rem"
-    fontWeight: 600
-    lineHeight: 1.3
-  title:
-    fontFamily: "Inter, system-ui, -apple-system, sans-serif"
-    fontSize: "1.125rem"
-    fontWeight: 600
-    lineHeight: 1.6
-  body:
-    fontFamily: "Inter, system-ui, -apple-system, sans-serif"
-    fontSize: "1.125rem"
-    fontWeight: 400
-    lineHeight: 1.6
-  label:
-    fontFamily: "Inter, system-ui, -apple-system, sans-serif"
-    fontSize: "0.875rem"
-    fontWeight: 400
-    lineHeight: 1.5
 rounded:
   sm: "4px"
   md: "8px"
@@ -78,16 +40,16 @@ components:
     padding: "2rem"
   faq-item:
     textColor: "{colors.neutral-body}"
-    typography: "{typography.title}"
+    typography: "text-base font-semibold"
     padding: "1.5rem 0"
   reference-link:
     textColor: "{colors.primary}"
-    typography: "{typography.title}"
+    typography: "text-sm font-semibold"
     rounded: "{rounded.sm}"
     padding: "0.25rem 0"
   module-row:
     textColor: "{colors.primary}"
-    typography: "{typography.title}"
+    typography: "text-title-md"
     padding: "1.25rem 0"
   navigation:
     backgroundColor: "{colors.neutral-bg}"
@@ -113,7 +75,7 @@ med den.
 **Key Characteristics:**
 
 - kjølig fjordblå aksent mot hvite og mørke nøytraler
-- Inter med middels tunge og balanserte overskrifter
+- Inter med tydelige, balanserte overskrifter
 - åpne tekstkolonner, innrammede referanser og én fremhevet driftsflate
 - tydelig responsiv rytme fremfor dekorativ kompleksitet
 
@@ -188,25 +150,17 @@ flater. Målte kontraster på den rendrede flaten:
 
 ## Typography
 
-Temaet leverer Inter og navngitte typeroller. Nettstedet tilpasser rollene i `assets/css/custom.css`: overskrifter bruker vekt 500, vanlig tekst 400 og FAQ og handlinger 600. Størrelsene er i `rem` og følger nettleserens skriftstørrelse; brødtekstens linjehøyde er 1,6.
+Nettstedet arver temaets Inter og responsive skala fra 18 til 19,2 px × 1,125 ved 16 px nettleserstandard. Overskrifter og vanlig tekst bruker vekt 400; FAQ og fremhevede lenker bruker eksplisitt 600. Størrelsene er i `rem` og følger nettleserens skriftstørrelse. Nettstedet har ingen lokal skrifttype, skala eller standardvekt; `assets/css/custom.css` beholder merkevarefarge og øvrige stedsspesifikke stiler.
 
-| Rolle | rem | Bruk |
-| --- | --- | --- |
-| Display | 2.375 / 3.25 | Hovedoverskrift, mobil / desktop |
-| Headline | 1.875 / 2.375 | Seksjonsoverskrift, mobil / desktop |
-| Underoverskrift | 1.625 | Underordnet overskrift |
-| FAQ-spørsmål | 1.125 | Brødtekststørrelse med vekt 600 |
-| Body | 1.125 | Brødtekst og skjemafelt |
-| Body large | 1.25 | Hero- og sideingress |
-| Label | 0.9383 / 1.0556 | Hjelpetekst / handlinger |
+Bruk [temaets typografiregler](themes/balevikit-tailwindcss-hugo-theme/README.md#typography) som eneste størrelsesskala. Sideingresser bruker `text-xl`, seksjonsingresser `text-lg`, brødtekst `text-base`, kontroller `text-sm` og metadata `text-xs`. Overskrifter arver HTML-standardene; kompakte korttitler bruker temaets tittelroller.
 
-`prose` bruker de samme overskriftsrollene og 18px brødtekst på alle bredder ved 16px nettleserstandard. Tekstkolonnene er begrenset for lesbarhet.
+`prose` bruker de samme overskriftsrollene og den responsive brødtekststørrelsen. Tekstkolonnene er begrenset for lesbarhet.
 
 ### Named Rules
 
 **The Quiet Hierarchy Rule.** Bruk størrelse, vekt og luft for å skille nivåer.
 Ikke legg til ekstra fonter, dekorativ tekst eller unødvendig fet skrift.
-Overskrifter holder vekt 500; FAQ og handlinger kan bruke 600.
+Overskrifter holder vekt 400; FAQ og fremhevede lenker kan bruke 600.
 
 ## Layout
 
@@ -345,14 +299,14 @@ FAQ er en liste med `<details>`-rader i én fullbredderamme. Raden har 1px skill
 i fjordblå ved 15 % over, mellom og under radene. Hele spørsmålsraden, inkludert
 24px vertikal padding, er klikkbar.
 Spørsmålet står til venstre (Title), og et fjordblått `+` til høyre roterer 45°
-når raden er åpen. Svaret bruker 18px brødtekst og er begrenset til lesbar
+når raden er åpen. Svaret bruker temaets brødtekst og er begrenset til lesbar
 linjelengde.
 
 ### Navigation
 
 Navigasjonen kommer fra temaet: en hvit flate med diskret bunnkant som
-scroller bort med siden. Lenkene bruker `text-label-lg` (ca. 17px/24px,
-vekt 600), 8px gap og minst 44px høyde. Fra 1024px står primærhandlingen
+scroller bort med siden. Lenkene bruker `text-label-lg` (16px, linjehøyde 1,4,
+vekt 400), 8px gap og minst 44px høyde. Fra 1024px står primærhandlingen
 «Ta kontakt» til høyre: fjordblå fylt knapp, 44px høy, med post-ikon, og den
 går til kontaktskjemaet. Den er konfigurert i `params.header` og skjules under
 1024px, der heroen bærer hovedhandlingen. Under 1024px erstattes lenkene av en
@@ -372,7 +326,7 @@ begrenset innholdsområde med lik luft over og under.
 
 Footeren bruker temaets mørke skiferflate (`#1b2932`) og tre kolonner som
 stables under 1024px. Kolonneoverskriftene bruker temaets `title-lg`
-(24px/1,35, vekt 600), brødteksten er 18px og lenkene er 18px med understrek
+(responsiv størrelse, linjehøyde 1,35, vekt 400), brødteksten bruker `text-base` og lenkene `text-label-lg` med understrek
 og minst 44px trykkflate. Kolonnene er «Kontakt oss» (kort oppfordring og
 lenken «Ta kontakt» til skjemaet), «Snarveger» (lenker til tjenester, referanser og spørsmål) og
 «Om oss» (organisasjonsnummer og sted). Under kolonnene ligger lenken til

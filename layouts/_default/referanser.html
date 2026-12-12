@@ -3,12 +3,12 @@
 <section class="bg-surface text-on-surface wrap-anywhere">
   <div class="container">
 
-    <h1 class="text-display-lg-mobile lg:text-display-lg text-balance text-center mt-0 mb-6">
+    <h1 class="text-balance text-center mt-0 mb-6">
       {{ .Title }}
     </h1>
 
     {{- with .Params.description }}
-    <p class="text-body-lg text-pretty text-gray-700 text-center max-w-3xl mx-auto mb-10">{{ . }}</p>
+    <p class="text-lg text-pretty text-gray-700 text-center max-w-3xl mx-auto mb-10">{{ . }}</p>
     {{- end }}
 
     {{- $aktiv := where .Params.prosjekter "merkelapp" "ne" "Avviklet" }}
@@ -17,7 +17,7 @@
     <ul role="list" class="grid gap-6 md:grid-cols-2 list-none p-0 m-0">
       {{- range $aktiv }}
       {{- $p := . }}
-      <li class="bg-white text-on-dominant border border-primary/20 rounded-lg p-6 md:p-8 flex flex-col items-start">
+      <li class="min-w-0 bg-white text-on-dominant border border-primary/20 rounded-lg p-6 md:p-8 flex flex-col items-start">
         {{- with .bilde }}
         <div class="mb-6 w-full overflow-hidden rounded-md border border-primary/20">
           {{- with $p.url }}
@@ -40,7 +40,7 @@
         <h2 class="text-title-md mt-0 mb-3">{{ .navn }}</h2>
         <p class="text-body-md text-pretty mt-0 mb-6">{{ .tekst }}</p>
         {{- with .url }}
-        <a href="{{ . }}" target="_blank" rel="noopener noreferrer" aria-label="Se nettsiden til {{ $p.navn }} (åpner i ny fane)" class="mt-auto inline-flex items-center gap-2 min-h-11 text-body-md font-semibold text-primary underline decoration-primary/40 underline-offset-4 hover:decoration-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">Se nettsiden {{ partial "components/icon.html" (dict "name" "arrow-top-right-on-square" "class" "size-5 shrink-0") }}</a>
+        <a href="{{ . }}" target="_blank" rel="noopener noreferrer" aria-label="Se nettsiden til {{ $p.navn }} (åpner i ny fane)" class="mt-auto inline-flex items-center gap-2 min-h-11 text-sm font-semibold text-primary underline decoration-primary/40 underline-offset-4 hover:decoration-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">Se nettsiden {{ partial "components/icon.html" (dict "name" "arrow-top-right-on-square" "class" "size-5 shrink-0") }}</a>
         {{- end }}
       </li>
       {{- end }}
@@ -48,7 +48,7 @@
 
     {{- with $avviklet }}
     <div class="mt-16">
-      <h2 class="text-title-md text-primary text-balance mt-0 mb-2">Avviklede løsninger</h2>
+      <h2 class="text-headline-md text-primary text-balance mt-0 mb-2">Avviklede løsninger</h2>
       <p class="text-body-md text-pretty text-gray-700 mt-0 mb-6">Prosjekter vi har levert, men som ikke lenger er i drift.</p>
       <ul role="list" class="grid gap-4 md:grid-cols-3 list-none p-0 m-0">
         {{- range . }}

@@ -1,5 +1,6 @@
 ---
 title: "Personvernerklæring"
+heading: "Personvern\u00ADerklæring" # Myk bindestrek uten å endre sidetittel i metadata.
 description: "Hva vi gjør med opplysningene du sender i kontaktskjemaet."
 hideCta: true
 ---

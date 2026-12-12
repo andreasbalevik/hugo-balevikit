@@ -9,10 +9,10 @@
 }}
 <section id="hva-vi-jobber-for" aria-labelledby="oversikt-heading" class="bg-surface text-on-surface">
     <div class="container">
-        <h2 id="oversikt-heading" class="text-headline-lg-mobile lg:text-headline-lg text-balance text-center mt-0 mb-10 text-primary">Hva kan vi hjelpe deg med?</h2>
+        <h2 id="oversikt-heading" class="text-balance text-center mt-0 mb-10 text-primary">Hva kan vi hjelpe deg med?</h2>
         <div class="grid gap-6 md:grid-cols-2 md:gap-8">
             <article class="min-w-0 bg-white border border-primary/20 rounded-md p-6 sm:p-8">
-                <div class="flex items-center gap-3 min-h-[3.9rem]">
+                <div class="flex items-center gap-3 min-h-16">
                     {{ partial "components/icon.html" (dict "name" "computer-desktop" "class" "size-7 shrink-0 text-primary") }}
                     <h3 class="text-title-lg text-primary text-balance my-0">Nettsider for bedrifter</h3>
                 </div>
@@ -20,7 +20,7 @@
                 <p class="text-body-md text-pretty mb-0">Vi lager enkle, moderne nettsider som viser hva bedriften tilbyr og gjør det enkelt for kundene å ta kontakt. Sidene fungerer like godt på mobil, nettbrett og PC.</p>
             </article>
             <article class="min-w-0 bg-white border border-primary/20 rounded-md p-6 sm:p-8">
-                <div class="flex items-center gap-3 min-h-[3.9rem]">
+                <div class="flex items-center gap-3 min-h-16">
                     {{ partial "components/icon.html" (dict "name" "code-bracket-square" "class" "size-7 shrink-0 text-primary") }}
                     <h3 class="text-title-lg text-primary text-balance my-0">Digitale verktøy</h3>
                 </div>
@@ -31,7 +31,7 @@
         <nav aria-label="Gå videre til løsningene" class="mt-10 border-t border-primary/20 pt-4">
             <ul role="list" class="list-none m-0 p-0 flex flex-wrap justify-center gap-x-8">
                 {{ range $snarveier }}
-                <li><a href="{{ .url }}" class="inline-flex min-h-11 items-center text-body-md font-semibold text-primary underline decoration-primary/40 underline-offset-4 hover:decoration-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">{{ .label }}</a></li>
+                <li><a href="{{ .url }}" class="inline-flex min-h-11 items-center text-sm font-semibold text-primary underline decoration-primary/40 underline-offset-4 hover:decoration-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">{{ .label }}</a></li>
                 {{ end }}
             </ul>
         </nav>

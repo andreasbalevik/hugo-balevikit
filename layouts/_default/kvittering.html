@@ -1,9 +1,9 @@
 {{ define "main" }}
 <div class="container">
     <div class="max-w-2xl mx-auto text-center">
-        <h1 class="text-display-lg-mobile lg:text-display-lg text-balance mt-0 mb-6 text-primary">{{ .Title }}</h1>
+        <h1 class="text-balance mt-0 mb-6 text-primary">{{ .Title }}</h1>
         <div class="text-body-md mb-8">{{ .Content }}</div>
-        <a href="{{ "/" | relURL }}" class="inline-block py-3 text-primary underline underline-offset-4 rounded focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">Tilbake til forsiden</a>
+        <a href="{{ "/" | relURL }}" class="inline-block py-3 text-sm text-primary underline underline-offset-4 rounded focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">Tilbake til forsiden</a>
     </div>
 </div>
 {{ end }}

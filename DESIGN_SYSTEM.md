@@ -23,22 +23,11 @@
 
 ## Typografi
 
-### Fonter
-- **Sans-serif** - Standard system fonts (Tailwind default)
+Typografien arves fra [temaets retningslinjer](themes/balevikit-tailwindcss-hugo-theme/README.md#typography). [DESIGN.md](DESIGN.md#typography) beskriver bruken på dette nettstedet. Ikke opprett en lokal skala eller egne standarder for skrifttype, størrelse, vekt eller linjehøyde.
 
-### Størrelser
-- **H1 (Hero)**: `text-5xl` (3rem / 48px)
-- **H2 (Seksjoner)**: `text-4xl` (2.25rem / 36px) 
-- **H3 (Cards)**: `text-2xl` (1.5rem / 24px)
-- **Body**: `text-base` (1rem / 16px)
-- **Body large**: `text-lg` (1.125rem / 18px)
-- **Small**: `text-sm` (0.875rem / 14px)
+Inter er selvhostet. Brødtekst og overskrifter bruker vekt 400; FAQ-spørsmål og fremhevede lenker beholder eksplisitt `font-semibold`. HTML-overskrifter får temaets standarder, mens kompakte korttitler bruker temaets tittelroller.
 
-### Font weights
-- **Bold**: `font-bold` (700) - Overskrifter
-- **Semibold**: `font-semibold` (600) - Sub-headings
-- **Medium**: `font-medium` (500) - Links og highlights
-- **Normal**: `font-normal` (400) - Body text
+Bruk `text-xl` for sideingress, `text-lg` for seksjonsingress, `text-base` eller arv for brødtekst, `text-sm` for kontroller og `text-xs` for metadata. Brødtekst har linjehøyde 1,6 på alle bredder. Lange tekstblokker holdes i lesbare kolonner.
 
 ## Layout
 
@@ -70,7 +59,7 @@ Bakgrunnsfargen strekker seg over **full bredde** (edge-to-edge), mens innholdet
 │  ┌───────────────────────────────────────┐ │
 │  │ [Container - max-w-7xl mx-auto px-8]  │ │
 │  │                                        │ │
-│  │  Overskrift (text-4xl, sentrert)      │ │
+│  │  Overskrift (temaets H2, sentrert)   │ │
 │  │  Undertekst (text-lg, sentrert)       │ │
 │  │                                        │ │
 │  │  ┌──────┐  ┌──────┐  ┌──────┐        │ │
@@ -166,7 +155,7 @@ Samme card-stil brukes i:
 - Sentrert (mx-auto)
 
 **Nivå 3 - Header (Overskrift + tekst)**
-- Overskrift (text-4xl, sentrert)
+- Overskrift (temaets H2, sentrert)
 - Undertekst (text-lg, sentrert, max-w-2xl)
 - Margin bottom (mb-16)
 
@@ -356,7 +345,7 @@ Vekslende pattern for visuell separasjon:
 - Grid kollapser til 1 kolonne
 - Navigation stacker vertikalt
 - Padding reduseres
-- Font sizes justeres (implisitt via responsive utilities)
+- H1 og H2 følger temaets responsive standarder; brødtekst følger den samme flytende skalaen
 
 ## Prinsipper
 
