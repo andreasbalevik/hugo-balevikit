@@ -68,6 +68,10 @@ Prototyping, MVP og IT-konsultasjon er fortsatt ikke egne tilbud på nettsiden.
 - Navnet er Balevik IT & Service.
 - Eksisterende innhold bruker norsk bokmål, kortfattet språk og en direkte
   kontaktinvitasjon.
+- Stemmen er eierens egen: kort og direkte, uten salgsspråk eller
+  prosjektjargon. Gjenbruk etablerte vendinger som «så lager vi et gratis
+  utkast», «så finner vi en dekkende løsning», «etter behov» og «uten
+  mellomledd» der de passer; ikke bytt dem ut med synonymer i forbifarten.
 - Kontaktinformasjon og organisasjonsnummer skal hentes fra nettstedets
   konfigurasjon, ikke kopieres inn flere steder.
 - Brukeren har fastsatt teknisk svart-hvitt hero-bilde med transparent blå

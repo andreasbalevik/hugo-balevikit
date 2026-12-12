@@ -47,7 +47,7 @@ disableKinds = ['taxonomy', 'term']
 
 [[params.footer.columns]]
   title = 'Kontakt oss'
-  text = 'Vi svarer på hverdager.'
+  text = 'Vi svarer på hverdager, innen 24 timer.'
   links = [{ label = 'Ta kontakt', url = '/#kontakt' }]
 
 [[params.footer.columns]]
