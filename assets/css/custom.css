@@ -2,34 +2,12 @@
    temaets README peker på denne overstyringen, og Tailwind beregner
    alfavarianter (bg-primary/10 osv.) fra verdien ved byggetid. Samme verdi er
    deklarert som [params.design].accent i hugo.toml, som gir temaets
-   --color-primary, --color-on-accent og kontrastsjekk på bygget.
-
-   Typografien bruker temaets roller med nettstedets egne størrelser og vekter. */
+   --color-primary, --color-on-accent og kontrastsjekk på bygget. */
 
 @theme {
   --color-primary: oklch(44% 0.11 244);
-  --text-display-lg-mobile: 2.375rem;
-  --text-display-lg: 3.25rem;
-  --text-display-lg-mobile--font-weight: 500;
-  --text-display-lg--font-weight: 500;
-  --text-headline-lg-mobile: 1.875rem;
-  --text-headline-lg: 2.375rem;
-  --text-headline-md: 1.625rem;
-  --text-headline-lg-mobile--font-weight: 500;
-  --text-headline-lg--font-weight: 500;
-  --text-headline-md--font-weight: 500;
-  --text-body-md: 1.125rem;
-  --text-body-lg: 1.25rem;
-  --text-label-sm--font-weight: 400;
 }
 
-.prose {
-  font-size: var(--text-body-md);
-
-  & :where(h4, h5, h6):not(:where([class~="not-prose"] *)) {
-    font-weight: var(--tw-font-weight, 500);
-  }
-}
 #hero h1,
 #hero p {
   text-shadow: 0 2px 8px rgb(0 25 43 / 0.4);
