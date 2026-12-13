@@ -33,7 +33,7 @@
     "description" $description
     "provider" $provider
     "url" .Permalink
-    "inLanguage" (.Site.LanguageCode | default "nb-NO")
+    "inLanguage" (.Site.Language.Locale | default "nb-NO")
   -}}
   {{- with $areas -}}
     {{- $service = merge $service (dict "areaServed" .) -}}

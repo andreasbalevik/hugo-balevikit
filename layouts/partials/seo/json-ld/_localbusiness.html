@@ -8,7 +8,7 @@
   "description": "{{ .Site.Params.description }}",
   {{ with resources.Get .Site.Params.logo }}"image": "{{ .Permalink }}",{{ end }}
   "url": "{{ .Site.BaseURL }}",
-  "inLanguage": "{{ .Site.LanguageCode | default "nb-NO" }}",
+  "inLanguage": "{{ .Site.Language.Locale | default "nb-NO" }}",
   "telephone": "{{ .Site.Params.phone }}",
   "email": "{{ .Site.Params.email }}",
   "knowsAbout": [

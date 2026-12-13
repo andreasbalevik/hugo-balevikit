@@ -1,6 +1,6 @@
 baseURL = 'https://balevikit.no/'
 defaultContentLanguage = 'nb'
-languageCode = 'nb-NO'
+locale = 'nb-NO'
 title = 'Balevik IT & Service'
 theme = 'balevikit-tailwindcss-hugo-theme'
 disableKinds = ['taxonomy', 'term']
