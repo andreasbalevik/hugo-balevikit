@@ -10,6 +10,5 @@ Gjelder dette Hugo-prosjektet og arbeid i temaet.
 
 - Ikke skriv eller behold automatiserte tester av noe slag i dette Hugo-prosjektet eller temaet. Dette gjelder også testfiler, testfixtures, testskript, selvtester og testrigger.
 - Behold produksjonsvalidering, inkludert skjema-, URL- og kontrastvalidering. Kjør `npm run build` ved relevante endringer; et Hugo-bygg er ikke en test eller visuell godkjenning.
-- Verifiser UI-endringer i en faktisk nettleser med tilgjengelige nettleserverktøy, uten å innføre en testrigg. Kontroller berørte sider og handlinger på mobil og desktop, inkludert 320 px, zoom, tastatur/fokus, uten JS og kontrast der det er relevant.
-- Hvis du ikke kan verifisere i nettleser eller kontrollen er ufullstendig, be brukeren sjekke resten manuelt. Oppgi konkrete sider, skjermbredder, handlinger og forventede resultater. Ikke lever bare en merknad om at nettleseren mangler.
+- Brukeren sjekker UI-endringer manuelt i nettleser. Bruk nettleserverktøy bare på forespørsel, og oppgi relevante sider, skjermbredder, handlinger og forventede resultater for brukerens kontroll. Ta med zoom, tastatur/fokus, uten JS og kontrast der endringen berører dette.
 - Oppgi hva som er bygget, kildekontrollert, faktisk kontrollert i nettleser og fortsatt venter på manuell kontroll. Ikke påstå kontroller som ikke er utført.

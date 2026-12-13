@@ -99,8 +99,7 @@ og behandlingen av henvendelser før publisering.
 
 - Ikke skriv eller behold automatiserte tester, testskript eller testrigger i dette Hugo-prosjektet eller temaet.
 - Behold produksjonsvalidering og kjør `npm run build` for å kontrollere at nettstedet bygger. Et vellykket bygg er ikke en visuell godkjenning.
-- Verifiser UI-endringer i en faktisk nettleser på mobil og desktop, inkludert berørte interaksjoner, tastatur/fokus og lesbarhet.
-- Hvis nettleserverifisering ikke kan gjennomføres, be brukeren kontrollere manuelt. Oppgi konkret hvilke sider, skjermbredder og handlinger som må sjekkes, og hva som fortsatt er uavklart.
+- Brukeren sjekker UI-endringer manuelt i nettleser. Bruk nettleserverktøy bare på forespørsel, og oppgi relevante sider, skjermbredder, handlinger og forventede resultater for brukerens kontroll.
 
 Se [AGENTS.md](AGENTS.md) for prosjektinstruksjonene.
 
