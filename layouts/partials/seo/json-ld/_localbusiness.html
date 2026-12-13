@@ -6,7 +6,7 @@
   "@id": "{{ .Site.BaseURL }}#business",
   "name": "{{ .Site.Title }}",
   "description": "{{ .Site.Params.description }}",
-  "image": "{{ .Site.BaseURL }}{{ .Site.Params.logo }}",
+  {{ with resources.Get .Site.Params.logo }}"image": "{{ .Permalink }}",{{ end }}
   "url": "{{ .Site.BaseURL }}",
   "inLanguage": "{{ .Site.LanguageCode | default "nb-NO" }}",
   "telephone": "{{ .Site.Params.phone }}",

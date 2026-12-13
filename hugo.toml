@@ -28,7 +28,7 @@ disableKinds = ['taxonomy', 'term']
   orgnr = '925316504'
   keywords = ['nettsider for bedrifter', 'lage nettside', 'statiske nettsider', 'enkel nettside for bedrift', 'digitale verktøy']
   author = 'Andreas Balevik'
-  ogimage = '/brand_image.jpg'
+  ogimage = 'images/hero-technology.jpg'
   
   # Local SEO
   location = 'Vestland, Norge'
@@ -79,6 +79,7 @@ disableKinds = ['taxonomy', 'term']
 
 [params.schema]
   localBusiness = true
+  businessFragment = "business"
 
 [params.business]
   name = 'Balevik IT & Service'
