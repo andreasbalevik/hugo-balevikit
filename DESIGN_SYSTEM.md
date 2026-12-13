@@ -25,9 +25,7 @@
 
 Typografien arves fra [temaets retningslinjer](themes/balevikit-tailwindcss-hugo-theme/README.md#typography). [DESIGN.md](DESIGN.md#typography) beskriver bruken på dette nettstedet. Ikke opprett en lokal skala eller egne standarder for skrifttype, størrelse, vekt eller linjehøyde.
 
-Inter er selvhostet. Brødtekst og overskrifter bruker vekt 400; FAQ-spørsmål og fremhevede lenker beholder eksplisitt `font-semibold`. HTML-overskrifter får temaets standarder, mens kompakte korttitler bruker temaets tittelroller.
-
-Bruk `text-xl` for sideingress, `text-lg` for seksjonsingress, `text-base` eller arv for brødtekst, `text-sm` for kontroller og `text-xs` for metadata. Brødtekst har linjehøyde 1,6 på alle bredder. Lange tekstblokker holdes i lesbare kolonner.
+Inter er selvhostet. HTML-overskrifter får temaets standarder, mens kompakte korttitler bruker temaets tittelroller. FAQ-spørsmål og fremhevede lenker kan bruke eksplisitt `font-semibold`. Lange tekstblokker holdes i lesbare kolonner.
 
 ## Layout
 

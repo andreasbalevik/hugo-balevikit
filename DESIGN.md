@@ -150,9 +150,9 @@ flater. Målte kontraster på den rendrede flaten:
 
 ## Typography
 
-Nettstedet arver temaets Inter og responsive skala fra 18 til 19,2 px × 1,125 ved 16 px nettleserstandard. Overskrifter og vanlig tekst bruker vekt 400; FAQ og fremhevede lenker bruker eksplisitt 600. Størrelsene er i `rem` og følger nettleserens skriftstørrelse. Nettstedet har ingen lokal skrifttype, skala eller standardvekt; `assets/css/custom.css` beholder merkevarefarge og øvrige stedsspesifikke stiler.
+Nettstedet arver temaets Inter, skala og standardvekter. Størrelsene følger nettleserens skriftstørrelse. Nettstedet har ingen lokal skrifttype, skala eller standardvekt; `assets/css/custom.css` beholder merkevarefarge og øvrige stedsspesifikke stiler.
 
-Bruk [temaets typografiregler](themes/balevikit-tailwindcss-hugo-theme/README.md#typography) som eneste størrelsesskala. Sideingresser bruker `text-xl`, seksjonsingresser `text-lg`, brødtekst `text-base`, kontroller `text-sm` og metadata `text-xs`. Overskrifter arver HTML-standardene; kompakte korttitler bruker temaets tittelroller.
+Bruk [temaets typografiregler](themes/balevikit-tailwindcss-hugo-theme/README.md#typography). Overskrifter arver HTML-standardene; kompakte korttitler bruker temaets tittelroller.
 
 `prose` bruker de samme overskriftsrollene og den responsive brødtekststørrelsen. Tekstkolonnene er begrenset for lesbarhet.
 
@@ -160,7 +160,7 @@ Bruk [temaets typografiregler](themes/balevikit-tailwindcss-hugo-theme/README.md
 
 **The Quiet Hierarchy Rule.** Bruk størrelse, vekt og luft for å skille nivåer.
 Ikke legg til ekstra fonter, dekorativ tekst eller unødvendig fet skrift.
-Overskrifter holder vekt 400; FAQ og fremhevede lenker kan bruke 600.
+FAQ og fremhevede lenker kan bruke eksplisitt vekt.
 
 ## Layout
 
@@ -324,14 +324,7 @@ begrenset innholdsområde med lik luft over og under.
 
 ### Footer
 
-Footeren bruker temaets mørke skiferflate (`#1b2932`) og tre kolonner som
-stables under 1024px. Kolonneoverskriftene bruker temaets `title-lg`
-(responsiv størrelse, linjehøyde 1,35, vekt 400), brødteksten bruker `text-base` og lenkene `text-label-lg` med understrek
-og minst 44px trykkflate. Kolonnene er «Kontakt oss» (kort oppfordring og
-lenken «Ta kontakt» til skjemaet), «Snarveger» (lenker til tjenester, referanser og spørsmål) og
-«Om oss» (organisasjonsnummer og sted). Under kolonnene ligger lenken til
-personvernerklæringen, opphavsrett og leverandørkreditering i temaets
-label-størrelse med vekt 400. E-post og telefon vises ikke i footeren.
+Footeren bruker temaets felles typografi og mørke skiferflate (`#1b2932`). De tre kolonnene stables under 1024px: «Kontakt oss» (kort oppfordring og lenken «Ta kontakt» til skjemaet), «Snarveger» (lenker til tjenester, referanser og spørsmål) og «Om oss» (organisasjonsnummer og sted). Under kolonnene ligger lenken til personvernerklæringen, opphavsrett og leverandørkreditering. E-post og telefon vises ikke i footeren.
 
 ### Til toppen
 
