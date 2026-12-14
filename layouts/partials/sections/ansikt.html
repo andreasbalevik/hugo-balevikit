@@ -3,8 +3,6 @@
     Bildet hentes fra assets/images/profil-andreas.png og beskjæres til kvadrat.
     Mangler bildet, vises bare teksten.
 */ -}}
-<section aria-labelledby="ansikt-heading" class="bg-surface text-on-surface">
-    <div class="container">
         <div class="flex flex-col gap-6 max-w-3xl mx-auto sm:flex-row sm:items-start sm:gap-8 md:gap-10">
             {{ with resources.Get "images/profil-andreas.png" }}
                 {{ $bilde := .Fill "320x320 Center webp" }}
@@ -12,8 +10,6 @@
             {{ end }}
             <div class="min-w-0">
                 <h2 id="ansikt-heading" class="text-balance mt-0 mb-4 text-primary">Hvem du snakker med</h2>
-                <p class="text-body-md text-pretty mt-0">Hei! Jeg heter Andreas Balevik og driver Balevik IT &amp; Service. Jeg utvikler nettsidene for kundene våre selv, så du forholder deg direkte til meg uten mellomledd. Vi retter oss mot bedrifter og leverer enkle, men gode digitale løsninger som får jobben gjort.</p>
+                <p class="text-base text-pretty mt-0">Hei! Jeg heter Andreas Balevik og driver Balevik IT &amp; Service. Jeg utvikler nettsidene for kundene våre selv, så du forholder deg direkte til meg uten mellomledd. Vi retter oss mot bedrifter og leverer enkle, men gode digitale løsninger som får jobben gjort.</p>
             </div>
         </div>
-    </div>
-</section>

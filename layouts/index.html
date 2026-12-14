@@ -1,7 +1,25 @@
 {{ define "main" }}
 {{ partial "sections/hero.html" . }}
-{{ partial "sections/oversikt.html" . }}
-{{ partial "sections/hvorfor-velge-oss.html" . }}
-{{ partial "sections/ansikt.html" . }}
-{{ partial "sections/kontakt.html" . }}
+{{ partial "components/section.html" (dict
+    "id" "hva-vi-jobber-for"
+    "ariaLabelledby" "oversikt-heading"
+    "background" "surface"
+    "content" (partial "sections/oversikt.html" .)
+) }}
+{{ partial "components/section.html" (dict
+    "ariaLabelledby" "hvorfor-velge-oss-heading"
+    "class" "bg-white text-on-dominant"
+    "content" (partial "sections/hvorfor-velge-oss.html" .)
+) }}
+{{ partial "components/section.html" (dict
+    "ariaLabelledby" "ansikt-heading"
+    "background" "surface"
+    "content" (partial "sections/ansikt.html" .)
+) }}
+{{ partial "components/section.html" (dict
+    "id" "kontakt"
+    "ariaLabelledby" "kontakt-heading"
+    "class" "bg-white text-on-dominant"
+    "content" (partial "sections/kontakt.html" .)
+) }}
 {{ end }}

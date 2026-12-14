@@ -49,11 +49,10 @@ components:
     padding: "0.25rem 0"
   module-row:
     textColor: "{colors.primary}"
-    typography: "text-title-md"
+    typography: "text-xl font-semibold"
     padding: "1.25rem 0"
   navigation:
     backgroundColor: "{colors.neutral-bg}"
-    height: "69px"
 ---
 
 # Design System: Balevik IT & Service
@@ -150,11 +149,11 @@ flater. Målte kontraster på den rendrede flaten:
 
 ## Typography
 
-Nettstedet arver temaets Inter, skala og standardvekter. Størrelsene følger nettleserens skriftstørrelse. Nettstedet har ingen lokal skrifttype, skala eller standardvekt; `assets/css/custom.css` beholder merkevarefarge og øvrige stedsspesifikke stiler.
+Nettstedet arver temaets Inter og normale Tailwind-tokenverdier. Rotstørrelsen er `112.5%`, som gir 18px ved nettleserens utgangspunkt på 16px. Brødtekst bruker `text-base` og vekt 400. H1 bruker `text-4xl`/600, H2 `text-3xl`/600 og H3 `text-2xl`/600. En eksplisitt ingress bruker `text-lg`/400. Størrelsene følger nettleserens skriftinnstillinger, ikke en flytende skjermbreddeskala.
 
-Bruk [temaets typografiregler](themes/balevikit-tailwindcss-hugo-theme/README.md#typography). Overskrifter arver HTML-standardene; kompakte korttitler bruker temaets tittelroller.
+Bruk [temaets typografiregler](themes/balevikit-tailwindcss-hugo-theme/README.md#typography). Kompakte tilbudstitler bruker `text-2xl`, mens mindre kort- og modultitler bruker `text-xl`. Overskriftene beholder sitt semantiske HTML-nivå og vekt 600. Metadata bruker `text-xs`, og etiketter og knapper bruker `text-sm`. Gamle tekstaliaser brukes ikke i lokale maler.
 
-`prose` bruker de samme overskriftsrollene og den responsive brødtekststørrelsen. Tekstkolonnene er begrenset for lesbarhet.
+`prose` bruker de samme overskriftsstørrelsene og `text-base`/400 for brødtekst, uten `prose-lg`. Tekstkolonnene er begrenset for lesbarhet. Nettstedet har ingen lokal skrifttype, skala eller standardvekt; `assets/css/custom.css` beholder merkevarefarge og øvrige stedsspesifikke stiler. Rem-baserte avstander og elementmål vokser med rotstørrelsen; nettstedet beholder vanlige Tailwind-avstander og eksisterende layout.
 
 ### Named Rules
 
@@ -164,12 +163,19 @@ FAQ og fremhevede lenker kan bruke eksplisitt vekt.
 
 ## Layout
 
+Pikselmål nedenfor som er utledet fra rem-klasser, beskriver et rotmål på
+16px. Ved nettstedets standard på 18px blir disse målene 12,5 % større;
+faste pikselmål og brytpunkter endres ikke.
+
 Seksjoner går kant-til-kant med hovedsakelig hvitt og utvalgte fjordtint-flater, mens
-`.container` samler innholdet ved maksimalt 1280px. Temaets oppdaterte
-container har 20px sidepadding og 48px vertikal padding som standard,
-32px sidepadding og 64px vertikal padding fra 1024px, og 80px vertikal
-padding fra 1536px. Header, innhold og footer deler samme innrykk. Heroen har 96px
-vertikal padding fra 768px.
+`.container` samler innholdet ved maksimalt 1280px. Header, innhold og footer
+deler temaets container og sideinnrykk. Heroen bruker `md:py-24` for vertikal
+padding fra 768px.
+
+Vanlige seksjoner bruker temaets `components/section.html` med `md`-luft.
+Driftsflaten og den avsluttende kontaktflaten på tjenestesiden bruker `sm`,
+fordi de allerede har innvendig luft. Heroen og den innfelte FAQ-seksjonen i
+innholdssider beholder sine egne rammer.
 
 Seksjonsinnhold, rammer og grid fyller containerens tilgjengelige bredde.
 Overskriftene er sentrert, og brødteksten er venstrejustert. Forsiden har to
@@ -188,9 +194,9 @@ en statusmerkelapp. Avviklede løsninger står i en egen gruppe som mindre kort
 i tre kolonner uten bilde. Kontaktskjemaet er venstrejustert; navn og e-post
 står i to like kolonner fra 768px.
 På mobil stables innholdet i leserekkefølge. Lange tekstblokker i `prose`
-har en sentrert lesekolonne på maksimalt 768px, mens bilder kan fylle kolonnen.
-Mellom seksjonsoverskrift og innhold er det vanligvis 40px. Navigasjonen er 69px høy og scroller bort med siden
-(ikke klebrig); `scroll-padding-top: 80px` ligger i temaet.
+har en sentrert lesekolonne på maksimalt `max-w-3xl`, mens bilder kan fylle
+kolonnen. Mellom seksjonsoverskrift og innhold brukes ofte `mb-10`.
+Navigasjonen scroller bort med siden (ikke klebrig).
 
 Siden er mobil-først. Hero-innhold, navigasjon, kontaktflater og lister skal
 fortsatt ha tydelig rekkefølge og ingen horisontal overflow på små skjermer.
@@ -305,8 +311,7 @@ linjelengde.
 ### Navigation
 
 Navigasjonen kommer fra temaet: en hvit flate med diskret bunnkant som
-scroller bort med siden. Lenkene bruker `text-label-lg` (16px, linjehøyde 1,4,
-vekt 400), 8px gap og minst 44px høyde. Fra 1024px står primærhandlingen
+scroller bort med siden. Lenkene bruker temaets standard typografi og trykkflater. Fra 1024px står primærhandlingen
 «Ta kontakt» til høyre: fjordblå fylt knapp, 44px høy, med post-ikon, og den
 går til kontaktskjemaet. Den er konfigurert i `params.header` og skjules under
 1024px, der heroen bærer hovedhandlingen. Under 1024px erstattes lenkene av en

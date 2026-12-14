@@ -25,12 +25,12 @@
 
 Typografien arves fra [temaets retningslinjer](themes/balevikit-tailwindcss-hugo-theme/README.md#typography). [DESIGN.md](DESIGN.md#typography) beskriver bruken på dette nettstedet. Ikke opprett en lokal skala eller egne standarder for skrifttype, størrelse, vekt eller linjehøyde.
 
-Inter er selvhostet. HTML-overskrifter får temaets standarder, mens kompakte korttitler bruker temaets tittelroller. FAQ-spørsmål og fremhevede lenker kan bruke eksplisitt `font-semibold`. Lange tekstblokker holdes i lesbare kolonner.
+Inter er selvhostet. Temaet bruker normal Tailwind-skala med rotstørrelse `112.5%`: brødtekst `text-base`/400, H1 `text-4xl`/600, H2 `text-3xl`/600, H3 `text-2xl`/600 og eksplisitt ingress `text-lg`/400. Kompakte korttitler bruker `text-2xl` eller `text-xl` uten å endre HTML-nivået. FAQ-spørsmål og fremhevede lenker kan bruke eksplisitt `font-semibold`. Lange tekstblokker holdes i lesbare kolonner.
 
 ## Layout
 
 ### Container
-- **Max width**: `max-w-7xl` (1280px)
+- **Max width**: `max-w-7xl` (80rem)
 - **Padding**: `px-8` (sides)
 - **Margin**: `mx-auto` (centered)
 
@@ -79,7 +79,7 @@ Bakgrunnsfargen strekker seg over **full bredde** (edge-to-edge), mens innholdet
 ```
 
 ### Spacing
-- **Section padding**: `py-24` (6rem / 96px vertikal)
+- **Section padding**: `py-24` (6rem vertikal)
 - **Gap mellom elementer**: `gap-8`, `gap-12`, `gap-16`
 - **Inner padding**: `p-8`, `p-12`, `p-16`
 - **Margin bottom**: `mb-4`, `mb-8`, `mb-16`
@@ -343,7 +343,7 @@ Vekslende pattern for visuell separasjon:
 - Grid kollapser til 1 kolonne
 - Navigation stacker vertikalt
 - Padding reduseres
-- H1 og H2 følger temaets responsive standarder; brødtekst følger den samme flytende skalaen
+- Overskrifter og brødtekst følger temaets faste Tailwind-størrelser med rotstørrelse `112.5%`; rem-baserte mål følger nettleserens skriftinnstillinger
 
 ## Prinsipper
 

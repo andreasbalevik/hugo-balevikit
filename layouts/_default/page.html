@@ -8,7 +8,7 @@
     </h1>
 
     {{- with .Params.description }}
-    <p class="text-lg text-pretty text-gray-700 text-center max-w-3xl mx-auto mb-6">{{ . }}</p>
+    <p class="text-lg font-normal text-pretty text-gray-700 text-center max-w-3xl mx-auto mb-6">{{ . }}</p>
     {{- end }}
 
     {{- if not .Date.IsZero }}
@@ -24,9 +24,9 @@
 
     {{- if not .Params.hideCta }}
     <div class="not-prose mt-16 bg-primary/2 border border-primary/20 rounded-lg p-4 sm:p-8 md:p-12 text-center">
-      <h2 class="text-headline-md text-balance mt-0 mb-4 text-primary">Ta kontakt</h2>
-      <p class="text-body-md text-pretty max-w-2xl mx-auto mb-8">Fortell kort hva du trenger, så lager vi et gratis utkast til nettsiden din.</p>
-      <a href="{{ "/" | relURL }}#kontakt" class="inline-flex max-w-full items-center justify-center gap-2 text-center text-label-lg bg-primary text-white px-4 sm:px-8 py-4 rounded-lg transition-colors duration-300 hover:bg-primary/90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary!">Ta kontakt</a>
+      <h2 class="text-2xl text-balance mt-0 mb-4 text-primary">Ta kontakt</h2>
+      <p class="text-base text-pretty max-w-2xl mx-auto mb-8">Fortell kort hva du trenger, så lager vi et gratis utkast til nettsiden din.</p>
+      <a href="{{ "/" | relURL }}#kontakt" class="inline-flex max-w-full items-center justify-center gap-2 text-center text-sm bg-primary text-white px-4 sm:px-8 py-4 rounded-lg transition-colors duration-300 hover:bg-primary/90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary!">Ta kontakt</a>
     </div>
     {{- end }}
 

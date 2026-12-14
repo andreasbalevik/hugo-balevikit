@@ -1,0 +1,64 @@
+    <h1 class="text-balance text-center mt-0 mb-6">
+      {{ .Title }}
+    </h1>
+
+    {{- with .Params.description }}
+    <p class="text-lg font-normal text-pretty text-gray-700 text-center max-w-3xl mx-auto mb-10">{{ . }}</p>
+    {{- end }}
+
+    {{- $aktiv := where .Params.prosjekter "merkelapp" "ne" "Avviklet" }}
+    {{- $avviklet := where .Params.prosjekter "merkelapp" "Avviklet" }}
+
+    <ul role="list" class="grid gap-6 md:grid-cols-2 list-none p-0 m-0">
+      {{- range $aktiv }}
+      {{- $p := . }}
+      <li class="min-w-0 bg-white text-on-dominant border border-primary/20 rounded-lg p-6 md:p-8 flex flex-col items-start">
+        {{- with .bilde }}
+        <div class="mb-6 w-full overflow-hidden rounded-md border border-primary/20">
+          {{- with $p.url }}
+          <p class="my-0 truncate border-b border-primary/15 bg-surface px-3 py-2 text-xs text-gray-700">{{ (urls.Parse .).Host }}</p>
+          {{- end }}
+          {{ partial "components/images/image.html" (dict
+            "src" .
+            "alt" (printf "Forsiden til %s" $p.navn)
+            "anchor" "Top"
+            "crops" (dict
+              "desktop" (dict "width" 1440 "height" 810)
+              "tablet" (dict "width" 1120 "height" 630)
+              "mobile" (dict "width" 560 "height" 315))
+            "sizes" "(min-width: 768px) 50vw, 100vw"
+            "imgClass" "block w-full h-auto") }}
+        </div>
+        {{- end }}
+        {{- with .merkelapp }}
+        <span class="mb-3 inline-block rounded-full border border-primary/20 bg-surface px-3 py-1 text-xs text-gray-700">{{ . }}</span>
+        {{- end }}
+        <h2 class="text-xl mt-0 mb-3">{{ .navn }}</h2>
+        <p class="text-base text-pretty mt-0 mb-6">{{ .tekst }}</p>
+        {{- with .url }}
+        <a href="{{ . }}" target="_blank" rel="noopener noreferrer" aria-label="Se nettsiden til {{ $p.navn }} (åpner i ny fane)" class="mt-auto inline-flex items-center gap-2 min-h-11 text-sm font-semibold text-primary underline decoration-primary/40 underline-offset-4 hover:decoration-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">Se nettsiden {{ partial "components/icon.html" (dict "name" "arrow-top-right-on-square" "class" "size-5 shrink-0") }}</a>
+        {{- end }}
+      </li>
+      {{- end }}
+    </ul>
+
+    {{- with $avviklet }}
+    <div class="mt-16">
+      <h2 class="text-2xl text-primary text-balance mt-0 mb-2">Avviklede løsninger</h2>
+      <p class="text-base text-pretty text-gray-700 mt-0 mb-6">Prosjekter vi har levert, men som ikke lenger er i drift.</p>
+      <ul role="list" class="grid gap-4 md:grid-cols-3 list-none p-0 m-0">
+        {{- range . }}
+        <li class="bg-white border border-primary/15 rounded-md p-4 md:p-5">
+          <h3 class="text-base font-semibold text-gray-700 text-balance mt-0 mb-1">{{ .navn }}</h3>
+          <p class="text-base text-pretty text-gray-700 mt-0 mb-0">{{ .tekst }}</p>
+        </li>
+        {{- end }}
+      </ul>
+    </div>
+    {{- end }}
+
+    <div class="mt-16 bg-white border border-primary/20 rounded-lg p-4 sm:p-8 md:p-12 text-center">
+      <h2 class="text-2xl text-balance mt-0 mb-4 text-primary">Trenger du en nettside?</h2>
+      <p class="text-base text-pretty max-w-2xl mx-auto mb-8">Fortell oss hva du trenger, så lager vi et gratis utkast til nettsiden din.</p>
+      <a href="{{ "/" | relURL }}#kontakt" class="inline-flex max-w-full items-center justify-center gap-2 text-center text-sm bg-primary text-white px-4 sm:px-8 py-4 rounded-lg transition-colors duration-300 hover:bg-primary/90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary!">Ta kontakt</a>
+    </div>

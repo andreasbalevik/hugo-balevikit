@@ -1,8 +1,42 @@
 {{ define "main" }}
-{{ partial "sections/hva-vi-jobber-for.html" . }}
-{{ partial "sections/moduler.html" . }}
-{{ partial "sections/ide-til-losning.html" . }}
-{{ partial "sections/drift.html" . }}
-{{ partial "sections/sporsmal.html" . }}
-{{ partial "sections/kontakt-cta.html" . }}
+{{ partial "components/section.html" (dict
+    "id" "hva-vi-jobber-for"
+    "ariaLabelledby" "hva-vi-jobber-for-heading"
+    "class" "bg-white text-on-dominant"
+    "content" (partial "sections/hva-vi-jobber-for.html" .)
+) }}
+{{ partial "components/section.html" (dict
+    "id" "moduler"
+    "ariaLabelledby" "moduler-heading"
+    "background" "surface"
+    "content" (partial "sections/moduler.html" .)
+) }}
+{{ partial "components/section.html" (dict
+    "id" "ide-til-losning"
+    "ariaLabelledby" "ide-til-losning-heading"
+    "class" "bg-white text-on-dominant"
+    "content" (partial "sections/ide-til-losning.html" .)
+) }}
+{{ partial "components/section.html" (dict
+    "id" "drift"
+    "ariaLabelledby" "drift-heading"
+    "spacing" "sm"
+    "class" "bg-white"
+    "content" (partial "sections/drift.html" .)
+) }}
+{{ with .Params.faq }}
+{{ partial "components/section.html" (dict
+    "id" "sporsmal"
+    "ariaLabelledby" "sporsmal-heading"
+    "background" "surface"
+    "class" "bg-linear-to-br from-white/30 to-transparent"
+    "content" (partial "sections/sporsmal.html" $)
+) }}
+{{ end }}
+{{ partial "components/section.html" (dict
+    "ariaLabelledby" "kontakt-cta-heading"
+    "spacing" "sm"
+    "class" "bg-white"
+    "content" (partial "sections/kontakt-cta.html" .)
+) }}
 {{ end }}
