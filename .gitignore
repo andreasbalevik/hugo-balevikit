@@ -6,3 +6,5 @@ hugo_stats.json
 .impeccable/live/server.json
 layouts/partials/impeccable-live.html
 .impeccable/live/public/
+
+.hugo_build.lock

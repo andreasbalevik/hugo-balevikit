@@ -1,8 +1,0 @@
-{
-  "files": [
-    "layouts/partials/impeccable-live.html"
-  ],
-  "insertBefore": "<!-- impeccable-live -->",
-  "commentSyntax": "html",
-  "cspChecked": true
-}
