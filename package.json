@@ -4,7 +4,8 @@
   "description": "Balevik IT & Service website",
   "scripts": {
     "dev": "hugo serve --disableFastRender",
-    "build": "hugo --minify",
+    "prebuild": "node scripts/check-boundaries.mjs",
+    "build": "hugo --gc --minify",
     "install": "cd themes/balevikit-tailwindcss-hugo-theme && npm install"
   },
   "devDependencies": {
