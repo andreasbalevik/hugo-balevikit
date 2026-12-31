@@ -1,11 +1,33 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
 [build]
   publish = "public"
   command = "git config core.quotepath false && git config core.precomposeunicode true && npm run build"
+  # Produksjon: hopp over bygg når bare dokumentasjon og repo-metadata er endret.
+  # Skriptet følger Netlify-regelen exit 0 = hopp over, exit 1 = bygg.
+  ignore = "bash ./scripts/netlify-ignore.sh"
 
 [build.environment]
   HUGO_VERSION = "0.160.1"
   HUGO_ENV = "production"
   HUGO_ENABLEGITINFO = "true"
+
+# Deploy Previews bruker byggminutter uten å endre produksjon.
+# Repoet har ingen Decap CMS-config, og publish_mode: editorial_workflow er ikke i bruk,
+# så CMS-brancher (cms/*) trenger ikke egne bygg.
+# ignore = "exit 0" stopper bygget. Se ignore-builds-dokumentasjonen.
+[context.deploy-preview]
+  ignore = "exit 0"
+
+# Branch-deploys hoppes over av samme grunn som Deploy Previews.
+[context.branch-deploy]
+  ignore = "exit 0"
+
+# Lokal plugin med Netlify cache-utils. Holder resources/_gen og Hugo cacheDir
+# mellom bygg, slik at bilder og Tailwind ikke må bygges fra bunnen hver gang.
+# Filbasert installasjon: package-stien må starte med . eller /.
+[[plugins]]
+  package = "/plugins/hugo-cache"
 
 [[redirects]]
   from = "/pris-pa-nettside/"
